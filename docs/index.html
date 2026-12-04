@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Link's Awakening DX HD for Nintendo 3DS</title>
+<meta name="description" content="A native Nintendo 3DS port of the Link's Awakening DX HD fan remake, rebuilt around two screens.">
+<meta property="og:title" content="Link's Awakening DX HD for Nintendo 3DS">
+<meta property="og:description" content="The game on the top screen. Items, map, quest progress and menus on the touch screen.">
+<meta property="og:image" content="https://mbaliver.github.io/ladxhd-3ds/screenshots/04-items.png">
+<style>
+  :root {
+    --paper: #eedebc;
+    --paper-deep: #dcc698;
+    --paper-light: #f7edd6;
+    --ink: #3a221c;
+    --ink-soft: #6b4a3c;
+    --line: #b89a68;
+    --night: #0c0c18;
+    --red: #b8202a;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--red); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { line-height: 1.2; margin: 0; }
+  h2 { font-size: 1.7rem; letter-spacing: .02em; }
+  h2::after {
+    content: ""; display: block; height: 6px; margin-top: 12px;
+    background: repeating-linear-gradient(90deg, var(--line) 0 6px, transparent 6px 12px);
+  }
+  section { padding: 56px 0 8px; }
+  .lead { color: var(--ink-soft); max-width: 62ch; }
+
+  /* ---------- hero ---------- */
+  header {
+    background: var(--night);
+    color: var(--paper-light);
+    border-bottom: 4px solid var(--ink);
+  }
+  .hero {
+    display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center;
+    padding: 48px 20px 56px;
+  }
+  .eyebrow {
+    display: inline-block; padding: 3px 10px; margin-bottom: 18px;
+    border: 2px solid var(--paper-deep); border-radius: 4px;
+    font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--paper-deep);
+  }
+  h1 { font-size: clamp(2rem, 5vw, 3.1rem); }
+  h1 span { display: block; font-size: .5em; font-weight: 600; color: var(--paper-deep); margin-top: 10px; }
+  .hero p { color: #d8ccb4; max-width: 46ch; margin: 20px 0 26px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block; padding: 12px 20px; border-radius: 6px;
+    font-weight: 700; text-decoration: none;
+    border: 2px solid var(--paper-deep); color: var(--paper-light);
+  }
+  .btn.primary { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+  .btn:hover, .btn:focus-visible { outline: 3px solid var(--paper-light); outline-offset: 2px; }
+  .tested { margin-top: 22px; font-size: .92rem; color: #b9ad96; }
+  .tested strong { color: var(--paper-light); }
+
+  /* ---------- console screens ---------- */
+  .screens {
+    background: #000; border: 3px solid #2a2a36; border-radius: 12px; padding: 10px;
+    line-height: 0;
+  }
+  .screens img {
+    display: block; width: 400px; max-width: 100%; height: auto;
+    image-rendering: pixelated; image-rendering: crisp-edges;
+  }
+
+  /* ---------- viewer ---------- */
+  .viewer { display: grid; grid-template-columns: auto 1fr; gap: 32px; align-items: start; margin-top: 28px; }
+  .tabs { display: grid; gap: 8px; }
+  .tab {
+    display: block; width: 100%; text-align: left; cursor: pointer;
+    padding: 12px 14px; border-radius: 6px;
+    background: var(--paper-light); border: 2px solid var(--line);
+    color: var(--ink); font: inherit;
+  }
+  .tab b { display: block; }
+  .tab small { color: var(--ink-soft); font-size: .88rem; }
+  .tab[aria-selected="true"] { background: var(--paper-deep); border-color: var(--ink); }
+  .tab:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+  /* ---------- features ---------- */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 28px; }
+  .card { background: var(--paper-light); border: 2px solid var(--line); border-radius: 8px; padding: 18px 20px; }
+  .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
+  .card p { margin: 0; color: var(--ink-soft); font-size: .95rem; }
+
+  /* ---------- install ---------- */
+  ol.steps { counter-reset: s; list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 14px; }
+  ol.steps > li {
+    counter-increment: s; position: relative;
+    background: var(--paper-light); border: 2px solid var(--line); border-radius: 8px;
+    padding: 16px 20px 16px 64px;
+  }
+  ol.steps > li::before {
+    content: counter(s); position: absolute; left: 18px; top: 16px;
+    width: 30px; height: 30px; border-radius: 50%;
+    background: var(--ink); color: var(--paper-light);
+    font-weight: 700; text-align: center; line-height: 30px;
+  }
+  ol.steps p { margin: 6px 0 0; }
+  code, pre { font: .9em/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace; }
+  code { background: var(--paper-deep); padding: 1px 5px; border-radius: 3px; }
+  pre { background: var(--night); color: var(--paper-light); padding: 12px 14px; border-radius: 6px; overflow-x: auto; margin: 10px 0 0; }
+  pre code { background: none; padding: 0; }
+  .os { margin-top: 10px; }
+  .os b { display: inline-block; min-width: 9ch; }
+
+  table { border-collapse: collapse; width: 100%; margin-top: 24px; background: var(--paper-light); }
+  th, td { text-align: left; padding: 10px 14px; border: 2px solid var(--line); }
+  th { background: var(--paper-deep); }
+
+  footer { margin-top: 64px; padding: 28px 0 40px; border-top: 4px solid var(--ink); color: var(--ink-soft); font-size: .9rem; }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero .screens { justify-self: center; }
+    .viewer { grid-template-columns: 1fr; }
+    .viewer .screens { justify-self: center; }
+    .tabs { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+    .tab small { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">Beta 0.9 · Nintendo 3DS homebrew</div>
+      <h1>Link's Awakening DX HD <span>running natively on your 3DS, across both screens</span></h1>
+      <p>The fan-made HD remake, rebuilt for the console: the game fills the top screen, and the touch
+         screen holds your items, map, quest progress and menus.</p>
+      <div class="buttons">
+        <a class="btn primary" href="https://github.com/MBaliver/ladxhd-3ds/releases/latest">Download 0.9</a>
+        <a class="btn" href="#install">How to install</a>
+        <a class="btn" href="https://github.com/MBaliver/ladxhd-3ds">Source on GitHub</a>
+      </div>
+      <p class="tested">Tested on a <strong>New Nintendo 2DS XL</strong> only, so far.
+         You need your own copy of the PC game: no game data is included.</p>
+    </div>
+    <div class="screens"><img src="screenshots/03-overworld.png" width="400" height="480"
+      alt="The overworld on the top screen and the Items page on the touch screen"></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="screens">
+    <h2>Every screen, redesigned for two displays</h2>
+    <p class="lead">The touch screen is where you act. The top screen shows the details. Pick a screen:</p>
+    <div class="viewer">
+      <div class="screens"><img id="shot" src="screenshots/04-items.png" width="400" height="480"
+        alt="Items page: drag an item onto a button to equip it"></div>
+      <div class="tabs" role="tablist" aria-label="Screens">
+        <button class="tab" role="tab" aria-selected="false" data-img="01-title.png"><b>Title</b><small>Press a button or touch the screen</small></button>
+        <button class="tab" role="tab" aria-selected="false" data-img="02-player-select.png"><b>Player Select</b><small>Tap a file to play; the top screen shows the save in detail</small></button>
+        <button class="tab" role="tab" aria-selected="true" data-img="04-items.png"><b>Items</b><small>Drag an item onto a button to equip it</small></button>
+        <button class="tab" role="tab" aria-selected="false" data-img="05-journey.png"><b>Journey</b><small>Instruments, heart pieces, shells, keys and key items</small></button>
+        <button class="tab" role="tab" aria-selected="false" data-img="06-map.png"><b>Map</b><small>The island map, with zoom</small></button>
+        <button class="tab" role="tab" aria-selected="false" data-img="07-dungeon-map.png"><b>Dungeon map</b><small>Floors, compass and chests</small></button>
+        <button class="tab" role="tab" aria-selected="false" data-img="08-pause.png"><b>Pause</b><small>Save, settings and quit</small></button>
+        <button class="tab" role="tab" aria-selected="false" data-img="09-settings-video.png"><b>Settings</b><small>Each option is explained on the top screen</small></button>
+        <button class="tab" role="tab" aria-selected="false" data-img="10-settings-camera.png"><b>Camera</b><small>Camera settings preview live over the game</small></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>What's in the port</h2>
+    <div class="grid">
+      <div class="card"><h3>Native, not emulated</h3><p>The whole HD remake translated to C++ and running directly on the console.</p></div>
+      <div class="card"><h3>Touch-screen pages</h3><p>Items, Journey and Map on the bottom screen. <code>SELECT</code> or the page buttons switch between them.</p></div>
+      <div class="card"><h3>Drag to equip</h3><p>Drag any item onto one of six buttons: <code>L</code> <code>R</code> <code>A</code> <code>B</code> <code>X</code> <code>Y</code>.</p></div>
+      <div class="card"><h3>Four save files</h3><p>Copy a file, or hold to erase it, with an undo if you change your mind.</p></div>
+      <div class="card"><h3>Seven settings pages</h3><p>Game, Redux, Camera, Video, Audio, Controls and Cheats, by touch or buttons.</p></div>
+      <div class="card"><h3>Zoom on the shoulder buttons</h3><p>Top-screen zoom at 1x, 2x, 3x or Auto with <code>ZL</code> / <code>ZR</code>.</p></div>
+      <div class="card"><h3>Languages</h3><p>The languages shipped with the HD remake, including Portuguese.</p></div>
+      <div class="card"><h3>HOME Menu banner</h3><p>An animated 3D banner, like a retail game.</p></div>
+    </div>
+  </section>
+
+  <section id="install">
+    <h2>Install</h2>
+    <p class="lead">You need a console with <a href="https://3ds.hacks.guide/">custom firmware</a> and FBI, your own copy of
+      <em>Link's Awakening DX HD</em> v2.0.6 for PC, and about 100 MB free on the SD card.</p>
+    <ol class="steps">
+      <li><b>Download the files</b>
+        <p>Get <code>ladxhd3ds.cia</code> from the <a href="https://github.com/MBaliver/ladxhd-3ds/releases/latest">latest release</a>.</p></li>
+      <li><b>Build the game folder on your PC</b>
+        <p class="os"><b>Windows</b> Download <code>prepare_sd.exe</code> from the same release and drag your game folder onto it.
+           A folder named <code>sd</code> appears next to it. Nothing else to install.</p>
+        <p class="os"><b>Linux, macOS</b> Run the script from the repository:</p>
+        <pre><code>git clone https://github.com/MBaliver/ladxhd-3ds
+cd ladxhd-3ds
+./prepare_sd.sh "/path/to/Link's Awakening DX HD v2.0.6"</code></pre></li>
+      <li><b>Copy it to the SD card</b>
+        <p>Copy the <code>sd/3ds</code> folder to the root of the card, merging it with the <code>3ds</code> folder already there.</p></li>
+      <li><b>Install and play</b>
+        <p>Install <code>ladxhd3ds.cia</code> with FBI, then start <em>Link's Awakening DX HD</em> from the HOME Menu.</p></li>
+    </ol>
+  </section>
+
+  <section id="compatibility">
+    <h2>Compatibility</h2>
+    <table>
+      <tr><th>Console</th><th>Status</th></tr>
+      <tr><td>New Nintendo 2DS XL</td><td>Tested, works</td></tr>
+      <tr><td>New Nintendo 3DS, New Nintendo 3DS XL</td><td>Same hardware, expected to work, not tested</td></tr>
+      <tr><td>Nintendo 3DS, 3DS XL, 2DS</td><td>Not tested</td></tr>
+    </table>
+    <p class="lead">This is a beta: expect bugs. If you try another model, please
+      <a href="https://github.com/MBaliver/ladxhd-3ds/issues">open an issue</a> and say what happened.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    Port by MBaliver / Bighead. <em>Link's Awakening DX HD</em> is a fan remake by its original author.
+    <em>The Legend of Zelda: Link's Awakening</em> is © Nintendo. This is an unofficial fan project, not affiliated with or
+    endorsed by Nintendo. The game's data files are not distributed here.
+  </div>
+</footer>
+
+<script>
+  const shot = document.getElementById('shot');
+  const tabs = [...document.querySelectorAll('.tab')];
+  function select(tab) {
+    tabs.forEach(t => t.setAttribute('aria-selected', t === tab ? 'true' : 'false'));
+    shot.src = 'screenshots/' + tab.dataset.img;
+    shot.alt = tab.querySelector('b').textContent + ': ' + tab.querySelector('small').textContent;
+  }
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(tab));
+    tab.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      const next = tabs[(i + d + tabs.length) % tabs.length];
+      next.focus(); select(next);
+    });
+  });
+</script>
+</body>
+</html>

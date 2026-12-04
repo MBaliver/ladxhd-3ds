@@ -28,4 +28,6 @@
 /.claude/
 /docs/*
 !/docs/screenshots/
+!/docs/index.html
+!/docs/.nojekyll
 __pycache__/
