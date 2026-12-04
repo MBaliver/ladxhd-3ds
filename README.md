@@ -3,7 +3,7 @@
 A native Nintendo 3DS port of **Link's Awakening DX HD**, the fan-made PC remake, rebuilt around two screens:
 the game plays on the top screen and the touch screen holds your items, map, quest progress and menus.
 
-**Beta 0.9.** Only the **New Nintendo 3DS** has been tested so far. See [Compatibility](#compatibility).
+**Beta 0.9.** Only the **New Nintendo 2DS XL** has been tested so far. See [Compatibility](#compatibility).
 
 > This repository contains no game data. You need your own copy of *Link's Awakening DX HD* v2.0.6 to play.
 
@@ -39,14 +39,21 @@ Every menu was redesigned for the 3DS: the bottom screen is where you act, the t
 
 You need:
 
-- A New Nintendo 3DS / New 2DS XL with [custom firmware](https://3ds.hacks.guide/) (Luma3DS) and FBI.
+- A New Nintendo 2DS XL (or New 3DS / New 3DS XL, see [Compatibility](#compatibility)) with [custom firmware](https://3ds.hacks.guide/) (Luma3DS) and FBI.
 - Your own copy of **Link's Awakening DX HD v2.0.6** for PC (the folder that holds `Data` and `Content`).
 - About 100 MB free on the SD card.
 
 Steps:
 
 1. Download `ladxhd3ds.cia` from the [latest release](../../releases/latest).
-2. Build the game folder on your PC (Linux, macOS, or Windows through WSL):
+2. Build the game folder on your PC. This makes a folder named `sd` with the game data and the
+   fast-loading packs the port uses.
+
+   **Windows:** download `prepare_sd.exe` from the same release and drag your *Link's Awakening DX HD*
+   folder onto it. Nothing else to install. The `sd` folder appears next to `prepare_sd.exe`.
+   Windows may warn that the program is unsigned: choose *More info* > *Run anyway*.
+
+   **Linux / macOS:**
 
    ```bash
    git clone https://github.com/MBaliver/ladxhd-3ds
@@ -54,7 +61,6 @@ Steps:
    ./prepare_sd.sh "/path/to/Link's Awakening DX HD v2.0.6"
    ```
 
-   This creates `sd/3ds/ladxhd` with the game data and the fast-loading packs the port uses.
    It needs `python3`, `g++`, `pkg-config` and the libpng development package
    (Debian/Ubuntu: `sudo apt install g++ pkg-config libpng-dev python3`).
 3. Copy the `sd/3ds` folder to the root of your SD card, merging it with the `3ds` folder already there.
@@ -76,9 +82,9 @@ has not been tested on a console.
 
 | Console | Status |
 |---|---|
-| New Nintendo 3DS | Tested, works |
-| New Nintendo 3DS XL, New Nintendo 2DS XL | Same hardware, expected to work, not tested |
-| Nintendo 3DS, 3DS XL, 2DS | Not tested. Performance was tuned for the faster New 3DS CPU |
+| New Nintendo 2DS XL | Tested, works |
+| New Nintendo 3DS, New Nintendo 3DS XL | Same hardware, expected to work, not tested |
+| Nintendo 3DS, 3DS XL, 2DS | Not tested. Performance was tuned for the faster "New" CPU |
 
 If you try it on another model, please open an issue and say what happened.
 
