@@ -126,6 +126,7 @@ How the source is laid out:
 
 ## Credits and legal
 
-- *Link's Awakening DX HD* is a fan remake by its original author; this port is built on that work.
+- 3DS port by MBaliver.
+- *Link's Awakening DX HD* is a fan remake developed by Bighead; this port is built on that work.
 - *The Legend of Zelda: Link's Awakening* is © Nintendo. This is an unofficial fan project, not affiliated
   with or endorsed by Nintendo. The game's data files are not distributed here: you must supply your own copy.

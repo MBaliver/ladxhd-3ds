@@ -29,5 +29,6 @@
 /docs/*
 !/docs/screenshots/
 !/docs/index.html
+!/docs/og.png
 !/docs/.nojekyll
 __pycache__/
