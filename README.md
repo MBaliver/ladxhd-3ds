@@ -5,6 +5,8 @@ the game plays on the top screen and the touch screen holds your items, map, que
 
 **Beta 0.9.** Only the **New Nintendo 2DS XL** has been tested so far. See [Compatibility](#compatibility).
 
+**[See the showcase page](https://mbaliver.github.io/ladxhd-3ds/)**
+
 > This repository contains no game data. You need your own copy of *Link's Awakening DX HD* v2.0.6 to play.
 
 ## Screens
