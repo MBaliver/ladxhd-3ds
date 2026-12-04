@@ -1,0 +1,31 @@
+# Build output
+/build/*
+!/build/Makefile
+!/build/check.sh
+/build-3ds/
+/transpiler/bin/
+/transpiler/obj/
+*.3dsx
+*.cia
+*.elf
+*.smdh
+
+# Generated from the game's assets (never commit game data)
+/out/
+/assets-out/
+/sd/
+
+# Third-party tools fetched separately (see README)
+/ref/
+/tools/3ds-bin/
+
+# Local work files
+*.orig
+*.before-*
+/tools/dev/azahar-ab/
+/tools/dev/*.v1
+/hwtest.json
+/.claude/
+/docs/*
+!/docs/screenshots/
+__pycache__/

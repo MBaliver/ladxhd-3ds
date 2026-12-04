@@ -1,0 +1,32 @@
+; PICA200 2D vertex shader for ladxhd-3ds
+
+; Uniforms
+.fvec projection[4]
+
+; Constants: x = 1/255, y = 1.0, z = 0.0, w = 0.0
+.constf scaleconst(0.00392156862745, 1.0, 0.0, 0.0)
+
+; Outputs
+.out outpos position
+.out outtc0 texcoord0
+.out outclr color
+
+; Inputs
+.alias inpos v0
+.alias intex v1
+.alias inclr v2
+
+.proc main
+	mov r0.xyz, inpos
+	mov r0.w,   scaleconst.yyyy
+
+	dp4 outpos.x, projection[0], r0
+	dp4 outpos.y, projection[1], r0
+	dp4 outpos.z, projection[2], r0
+	dp4 outpos.w, projection[3], r0
+
+	mov outtc0, intex
+	mul outclr, scaleconst.xxxx, inclr
+
+	end
+.end

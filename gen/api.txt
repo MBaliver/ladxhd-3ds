@@ -1,0 +1,1013 @@
+(bool IsDown, bool WasDown, int? TouchId) :: Field (bool IsDown, bool WasDown, int? TouchId).IsDown
+(bool IsDown, bool WasDown, int? TouchId) :: Field (bool IsDown, bool WasDown, int? TouchId).TouchId
+(bool IsDown, bool WasDown, int? TouchId) :: Field (bool IsDown, bool WasDown, int? TouchId).WasDown
+(int Index, int X, int Y) :: Field (int Index, int X, int Y).Index
+(int Index, int X, int Y) :: Field (int Index, int X, int Y).X
+(int Index, int X, int Y) :: Field (int Index, int X, int Y).Y
+(int Level, Microsoft.Xna.Framework.Vector2 Teleport) :: Field (int Level, Microsoft.Xna.Framework.Vector2 Teleport).Level
+(int Level, Microsoft.Xna.Framework.Vector2 Teleport) :: Field (int Level, Microsoft.Xna.Framework.Vector2 Teleport).Teleport
+(int X, int Y, int Value) :: Field (int X, int Y, int Value).Value
+(int X, int Y, int Value) :: Field (int X, int Y, int Value).X
+(int X, int Y, int Value) :: Field (int X, int Y, int Value).Y
+(string Text, string Tooltip, System.Type Page) :: Field (string Text, string Tooltip, System.Type Page).Page
+(string Text, string Tooltip, System.Type Page) :: Field (string Text, string Tooltip, System.Type Page).Text
+(string Text, string Tooltip, System.Type Page) :: Field (string Text, string Tooltip, System.Type Page).Tooltip
+(T1, T2, T3) :: Field (T1, T2, T3).Item1
+(T1, T2, T3) :: Field (T1, T2, T3).Item2
+(T1, T2, T3) :: Field (T1, T2, T3).Item3
+(T1, T2) :: Field (T1, T2).Item2
+BASE Microsoft.Xna.Framework.Game <- Game1
+BASE Microsoft.Xna.Framework.GameComponent <- InputHandler
+BASE object <- AchievementManager
+BASE object <- AchievementOverlay
+BASE object <- AFrame
+BASE object <- AiDamageState
+BASE object <- AiDeepWaterState
+BASE object <- AiFallState
+BASE object <- AiState
+BASE object <- AiStunnedState
+BASE object <- AiTrigger
+BASE object <- Animation
+BASE object <- AnimationHelper
+BASE object <- Animator
+BASE object <- AnimatorSaveLoad
+BASE object <- ASprite
+BASE object <- AtlasEntry
+BASE object <- AudioManager
+BASE object <- Basics
+BASE object <- ButtonMapper
+BASE object <- Camera
+BASE object <- CameraField
+BASE object <- Cartridge
+BASE object <- CBox
+BASE object <- CDynamicEffectInstance
+BASE object <- Chain
+BASE object <- CheatSystem
+BASE object <- Cloud
+BASE object <- Component
+BASE object <- ComponentDrawPool
+BASE object <- ComponentPool
+BASE object <- ConditionNode
+BASE object <- ControlHandler
+BASE object <- CPosition
+BASE object <- CRectangle
+BASE object <- CSprite
+BASE object <- CubicBezier
+BASE object <- DataMapSerializer
+BASE object <- DefaultPlatformWindow
+BASE object <- DialogAction
+BASE object <- DialogHelper
+BASE object <- DialogPath
+BASE object <- DialogPathLoader
+BASE object <- DictAtlasEntry
+BASE object <- DiscoveryFog
+BASE object <- DoubleAverage
+BASE object <- DrawHelper
+BASE object <- DrawTile
+BASE object <- DungeonOverlay
+BASE object <- EnemyLives
+BASE object <- Frame
+BASE object <- GameBoyCPU
+BASE object <- GameFS
+BASE object <- GameItem
+BASE object <- GameItemCollected
+BASE object <- GameManager
+BASE object <- GameMath
+BASE object <- GameObject
+BASE object <- GameObjectItem
+BASE object <- GameObjectTemplate
+BASE object <- GameObjectTemplates
+BASE object <- GameSequence
+BASE object <- GameSettings
+BASE object <- GameSystem
+BASE object <- GbsPlayer
+BASE object <- GeneralMemory
+BASE object <- GraphicsCapabilities
+BASE object <- HdTexture
+BASE object <- HUDOverlay
+BASE object <- InputCharacter
+BASE object <- InterfaceElement
+BASE object <- InterfacePage
+BASE object <- InventoryOverlay
+BASE object <- ItemDrawHelper
+BASE object <- ItemDropTable
+BASE object <- ItemManager
+BASE object <- ItemSlotOverlay
+BASE object <- Language
+BASE object <- LocalPlatformFileSystem
+BASE object <- LocalUserDataPaths
+BASE object <- Map
+BASE object <- MapData
+BASE object <- MapManager
+BASE object <- MapOverlay
+BASE object <- MapStates
+BASE object <- MiniMap
+BASE object <- MipChain
+BASE object <- ModFile
+BASE object <- MusicPlayer
+BASE object <- NullPlatformInput
+BASE object <- NullTextInputService
+BASE object <- ObjActivator
+BASE object <- ObjectManager
+BASE object <- ObjectTile
+BASE object <- OpCycle
+BASE object <- OpLength
+BASE object <- OverlayManager
+BASE object <- PageManager
+BASE object <- PageTooltip
+BASE object <- PhotoOverlay
+BASE object <- PlatformDisplayConfiguration
+BASE object <- PlatformPresentation
+BASE object <- PlayingSoundEffect
+BASE object <- Resources
+BASE object <- SaveCondition
+BASE object <- SaveGameSaveLoad
+BASE object <- SaveLoadMap
+BASE object <- SaveManager
+BASE object <- SaveState
+BASE object <- SaveStateManager
+BASE object <- ScaleBox
+BASE object <- Screen
+BASE object <- ScreenManager
+BASE object <- SeqDrawable
+BASE object <- SettingsSaveLoad
+BASE object <- SharedSaveSync
+BASE object <- SheetAnimation
+BASE object <- SheetAnimator
+BASE object <- SimpleFps
+BASE object <- Sound
+BASE object <- SpriteAtlas
+BASE object <- SpriteAtlasSerialization
+BASE object <- SpriteShader
+BASE object <- SystemAi
+BASE object <- SystemAnimation
+BASE object <- SystemBody
+BASE object <- SystemSolids
+BASE object <- TextboxOverlay
+BASE object <- TileMap
+BASE object <- UiElement
+BASE object <- UiManager
+BASE object <- UnavailableFileDialogService
+BASE object <- UnavailablePhotoPrintService
+BASE object <- UnavailableSharedSaveService
+BASE object <- Values
+BASE object <- VirtualButton
+BASE object <- VirtualController
+BASE object <- VirtualStick
+BASE System.Enum <- AtlasLanguage
+BASE System.Enum <- AtlasVariant
+BASE System.Enum <- BlainoAttack
+BASE System.Enum <- BodyCollision
+BASE System.Enum <- CButtons
+BASE System.Enum <- CollisionTypes
+BASE System.Enum <- DeathState
+BASE System.Enum <- Directions
+BASE System.Enum <- DoorStates
+BASE System.Enum <- FieldStates
+BASE System.Enum <- GameObjectTag
+BASE System.Enum <- GameScaleDirection
+BASE System.Enum <- Gravities
+BASE System.Enum <- HitCollision
+BASE System.Enum <- HitType
+BASE System.Enum <- InputEventReturn
+BASE System.Enum <- MarinState
+BASE System.Enum <- MenuState
+BASE System.Enum <- PlatformTouchState
+BASE System.Enum <- PushType
+BASE System.Enum <- SpawnState
+BASE System.Enum <- State
+BASE System.Enum <- States
+BASE System.Enum <- ToastState
+BASE System.Enum <- TransitionAnimation
+BASE System.Enum <- TransitionState
+BASE System.MulticastDelegate <- AnimationEvent
+BASE System.MulticastDelegate <- BFunction
+BASE System.MulticastDelegate <- CollisionTemplate
+BASE System.MulticastDelegate <- DeepWaterFunction
+BASE System.MulticastDelegate <- DrawFunc
+BASE System.MulticastDelegate <- DrawTemplate
+BASE System.MulticastDelegate <- HitTemplate
+BASE System.MulticastDelegate <- HoleAbsorbFunction
+BASE System.MulticastDelegate <- HoleOnPullFunction
+BASE System.MulticastDelegate <- InitFunction
+BASE System.MulticastDelegate <- InteractTemplate
+BASE System.MulticastDelegate <- KeyChangeTemplate
+BASE System.MulticastDelegate <- MoveCollisionFunction
+BASE System.MulticastDelegate <- ObjectActivator
+BASE System.MulticastDelegate <- ObjectCollisionTemplate
+BASE System.MulticastDelegate <- OcarinaPlayedTemplate
+BASE System.MulticastDelegate <- OnBurnDelegate
+BASE System.MulticastDelegate <- OnDamagedPlayerTemplate
+BASE System.MulticastDelegate <- OnDamageTemplate
+BASE System.MulticastDelegate <- OnDeleteTemplate
+BASE System.MulticastDelegate <- OnDrownedFunction
+BASE System.MulticastDelegate <- OnLiveZero
+BASE System.MulticastDelegate <- OnResetDelegate
+BASE System.MulticastDelegate <- OnStunFunction
+BASE System.MulticastDelegate <- OnStunReleaseFunction
+BASE System.MulticastDelegate <- PositionChanged
+BASE System.MulticastDelegate <- PullFunction
+BASE System.MulticastDelegate <- PushableTemplate
+BASE System.MulticastDelegate <- StartFunction
+BASE System.MulticastDelegate <- StringFunction
+BASE System.MulticastDelegate <- ThrowFunction
+BASE System.MulticastDelegate <- TriggerEndFunction
+BASE System.MulticastDelegate <- TriggerFunction
+BASE System.MulticastDelegate <- UiFunction
+BASE System.MulticastDelegate <- UpdateFunction
+BASE System.MulticastDelegate <- UpdatePositionFunction
+BASE System.MulticastDelegate <- UpdateTemplate
+BASE System.ValueType <- AnimationKeyframe
+BASE System.ValueType <- Box
+BASE System.ValueType <- ChoiceButton
+BASE System.ValueType <- CloudPart
+BASE System.ValueType <- HistoryFrame
+BASE System.ValueType <- LightSettings
+BASE System.ValueType <- LoopPoints
+BASE System.ValueType <- LootTable
+BASE System.ValueType <- MiniMapOverrides
+BASE System.ValueType <- MiniMapTile
+BASE System.ValueType <- MoveStep
+BASE System.ValueType <- PcmChunk
+BASE System.ValueType <- PhotoPrintJob
+BASE System.ValueType <- PlatformTouch
+BASE System.ValueType <- RandomTable
+BASE System.ValueType <- RectangleF
+BASE System.ValueType <- RoomState
+BASE System.ValueType <- Seagull
+BASE System.ValueType <- StarAnimation
+BASE System.ValueType <- VertexPositionPositionColorTexture
+bool :: Method bool.ToString()
+bool :: Method static bool.Parse(string)
+bool :: Method static bool.TryParse(string?, out bool)
+byte :: Method static byte.Parse(string)
+char :: Method char.ToString()
+char :: Method static char.IsControl(char)
+double :: Method static double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double)
+float :: Field static float.MaxValue
+float :: Method float.CompareTo(float)
+float :: Method float.ToString(System.IFormatProvider?)
+float :: Method static float.IsInfinity(float)
+float :: Method static float.IsNaN(float)
+float :: Method static float.Parse(string, System.IFormatProvider?)
+float :: Method static float.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out float)
+IFACE Microsoft.Xna.Framework.Graphics.IVertexType <- VertexPositionPositionColorTexture
+IFACE System.IComparable <- GameObjectItem
+IFACE System.IComparable<T> <- DrawComponent
+IFACE System.IDisposable <- CDynamicEffectInstance
+int :: Field static int.MaxValue
+int :: Field static int.MinValue
+int :: Method int.CompareTo(int)
+int :: Method int.ToString()
+int :: Method static int.Parse(string)
+int :: Method static int.TryParse(string?, out int)
+int :: Method static int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int)
+long :: Method static long.TryParse(string?, out long)
+Microsoft.Xna.Framework.Audio.AudioChannels :: Field static Microsoft.Xna.Framework.Audio.AudioChannels.Mono
+Microsoft.Xna.Framework.Audio.AudioChannels :: Field static Microsoft.Xna.Framework.Audio.AudioChannels.Stereo
+Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance :: Method Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance.DynamicSoundEffectInstance(int, Microsoft.Xna.Framework.Audio.AudioChannels)
+Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance :: Method Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance.Pause()
+Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance :: Method Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance.Play()
+Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance :: Method Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance.Resume()
+Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance :: Method Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance.Stop()
+Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance :: Method Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance.SubmitBuffer(byte[], int, int)
+Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance :: Property Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance.PendingBufferCount
+Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance :: Property Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance.State
+Microsoft.Xna.Framework.Audio.SoundEffect :: Method Microsoft.Xna.Framework.Audio.SoundEffect.CreateInstance()
+Microsoft.Xna.Framework.Audio.SoundEffect :: Method static Microsoft.Xna.Framework.Audio.SoundEffect.FromStream(System.IO.Stream)
+Microsoft.Xna.Framework.Audio.SoundEffectInstance :: Method Microsoft.Xna.Framework.Audio.SoundEffectInstance.Dispose()
+Microsoft.Xna.Framework.Audio.SoundEffectInstance :: Method Microsoft.Xna.Framework.Audio.SoundEffectInstance.Pause()
+Microsoft.Xna.Framework.Audio.SoundEffectInstance :: Method Microsoft.Xna.Framework.Audio.SoundEffectInstance.Play()
+Microsoft.Xna.Framework.Audio.SoundEffectInstance :: Method Microsoft.Xna.Framework.Audio.SoundEffectInstance.Resume()
+Microsoft.Xna.Framework.Audio.SoundEffectInstance :: Method Microsoft.Xna.Framework.Audio.SoundEffectInstance.Stop()
+Microsoft.Xna.Framework.Audio.SoundEffectInstance :: Property Microsoft.Xna.Framework.Audio.SoundEffectInstance.IsLooped
+Microsoft.Xna.Framework.Audio.SoundEffectInstance :: Property Microsoft.Xna.Framework.Audio.SoundEffectInstance.Pitch
+Microsoft.Xna.Framework.Audio.SoundEffectInstance :: Property Microsoft.Xna.Framework.Audio.SoundEffectInstance.State
+Microsoft.Xna.Framework.Audio.SoundEffectInstance :: Property Microsoft.Xna.Framework.Audio.SoundEffectInstance.Volume
+Microsoft.Xna.Framework.Audio.SoundState :: Field static Microsoft.Xna.Framework.Audio.SoundState.Paused
+Microsoft.Xna.Framework.Audio.SoundState :: Field static Microsoft.Xna.Framework.Audio.SoundState.Playing
+Microsoft.Xna.Framework.Audio.SoundState :: Field static Microsoft.Xna.Framework.Audio.SoundState.Stopped
+Microsoft.Xna.Framework.Color :: Method Microsoft.Xna.Framework.Color.Color(byte, byte, byte, byte)
+Microsoft.Xna.Framework.Color :: Method Microsoft.Xna.Framework.Color.Color(int, int, int, int)
+Microsoft.Xna.Framework.Color :: Method Microsoft.Xna.Framework.Color.Color(int, int, int)
+Microsoft.Xna.Framework.Color :: Method Microsoft.Xna.Framework.Color.Color(Microsoft.Xna.Framework.Color, float)
+Microsoft.Xna.Framework.Color :: Method Microsoft.Xna.Framework.Color.ToVector4()
+Microsoft.Xna.Framework.Color :: Method static Microsoft.Xna.Framework.Color.Lerp(Microsoft.Xna.Framework.Color, Microsoft.Xna.Framework.Color, float)
+Microsoft.Xna.Framework.Color :: Method static Microsoft.Xna.Framework.Color.operator !=(Microsoft.Xna.Framework.Color, Microsoft.Xna.Framework.Color)
+Microsoft.Xna.Framework.Color :: Method static Microsoft.Xna.Framework.Color.operator *(Microsoft.Xna.Framework.Color, float)
+Microsoft.Xna.Framework.Color :: Method static Microsoft.Xna.Framework.Color.operator ==(Microsoft.Xna.Framework.Color, Microsoft.Xna.Framework.Color)
+Microsoft.Xna.Framework.Color :: Property Microsoft.Xna.Framework.Color.A
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.AliceBlue
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.Aqua
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.Black
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.Blue
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.CadetBlue
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.DarkBlue
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.DarkRed
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.DeepPink
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.DodgerBlue
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.Gray
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.Green
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.GreenYellow
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.HotPink
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.LightBlue
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.LightGray
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.Orange
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.OrangeRed
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.Pink
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.Red
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.Sienna
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.Transparent
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.White
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.Yellow
+Microsoft.Xna.Framework.Color :: Property static Microsoft.Xna.Framework.Color.YellowGreen
+Microsoft.Xna.Framework.Content.ContentManager :: Method Microsoft.Xna.Framework.Content.ContentManager.Load<T>(string)
+Microsoft.Xna.Framework.Content.ContentManager :: Method Microsoft.Xna.Framework.Content.ContentManager.Unload()
+Microsoft.Xna.Framework.Content.ContentManager :: Property Microsoft.Xna.Framework.Content.ContentManager.RootDirectory
+Microsoft.Xna.Framework.Game :: Event Microsoft.Xna.Framework.Game.Activated
+Microsoft.Xna.Framework.Game :: Event Microsoft.Xna.Framework.Game.Exiting
+Microsoft.Xna.Framework.Game :: Method Microsoft.Xna.Framework.Game.Draw(Microsoft.Xna.Framework.GameTime)
+Microsoft.Xna.Framework.Game :: Method Microsoft.Xna.Framework.Game.Exit()
+Microsoft.Xna.Framework.Game :: Method Microsoft.Xna.Framework.Game.Initialize()
+Microsoft.Xna.Framework.Game :: Method Microsoft.Xna.Framework.Game.Update(Microsoft.Xna.Framework.GameTime)
+Microsoft.Xna.Framework.Game :: Property Microsoft.Xna.Framework.Game.Components
+Microsoft.Xna.Framework.Game :: Property Microsoft.Xna.Framework.Game.Content
+Microsoft.Xna.Framework.Game :: Property Microsoft.Xna.Framework.Game.IsActive
+Microsoft.Xna.Framework.Game :: Property Microsoft.Xna.Framework.Game.IsFixedTimeStep
+Microsoft.Xna.Framework.Game :: Property Microsoft.Xna.Framework.Game.IsMouseVisible
+Microsoft.Xna.Framework.Game :: Property Microsoft.Xna.Framework.Game.Services
+Microsoft.Xna.Framework.Game :: Property Microsoft.Xna.Framework.Game.Window
+Microsoft.Xna.Framework.GameComponent :: Method Microsoft.Xna.Framework.GameComponent.GameComponent(Microsoft.Xna.Framework.Game)
+Microsoft.Xna.Framework.GameServiceContainer :: Method Microsoft.Xna.Framework.GameServiceContainer.GetService(System.Type)
+Microsoft.Xna.Framework.GameTime :: Property Microsoft.Xna.Framework.GameTime.ElapsedGameTime
+Microsoft.Xna.Framework.GameTime :: Property Microsoft.Xna.Framework.GameTime.TotalGameTime
+Microsoft.Xna.Framework.GameWindow :: Property Microsoft.Xna.Framework.GameWindow.ClientBounds
+Microsoft.Xna.Framework.Graphics.Blend :: Field static Microsoft.Xna.Framework.Graphics.Blend.InverseSourceAlpha
+Microsoft.Xna.Framework.Graphics.Blend :: Field static Microsoft.Xna.Framework.Graphics.Blend.One
+Microsoft.Xna.Framework.Graphics.BlendFunction :: Field static Microsoft.Xna.Framework.Graphics.BlendFunction.Add
+Microsoft.Xna.Framework.Graphics.BlendFunction :: Field static Microsoft.Xna.Framework.Graphics.BlendFunction.Max
+Microsoft.Xna.Framework.Graphics.BlendState :: Field static Microsoft.Xna.Framework.Graphics.BlendState.AlphaBlend
+Microsoft.Xna.Framework.Graphics.BlendState :: Field static Microsoft.Xna.Framework.Graphics.BlendState.NonPremultiplied
+Microsoft.Xna.Framework.Graphics.BlendState :: Field static Microsoft.Xna.Framework.Graphics.BlendState.Opaque
+Microsoft.Xna.Framework.Graphics.BlendState :: Method Microsoft.Xna.Framework.Graphics.BlendState.BlendState()
+Microsoft.Xna.Framework.Graphics.BlendState :: Property Microsoft.Xna.Framework.Graphics.BlendState.AlphaBlendFunction
+Microsoft.Xna.Framework.Graphics.BlendState :: Property Microsoft.Xna.Framework.Graphics.BlendState.AlphaDestinationBlend
+Microsoft.Xna.Framework.Graphics.BlendState :: Property Microsoft.Xna.Framework.Graphics.BlendState.AlphaSourceBlend
+Microsoft.Xna.Framework.Graphics.BlendState :: Property Microsoft.Xna.Framework.Graphics.BlendState.ColorBlendFunction
+Microsoft.Xna.Framework.Graphics.BlendState :: Property Microsoft.Xna.Framework.Graphics.BlendState.ColorDestinationBlend
+Microsoft.Xna.Framework.Graphics.BlendState :: Property Microsoft.Xna.Framework.Graphics.BlendState.ColorSourceBlend
+Microsoft.Xna.Framework.Graphics.CullMode :: Field static Microsoft.Xna.Framework.Graphics.CullMode.None
+Microsoft.Xna.Framework.Graphics.DefaultColorProcessors :: Field static Microsoft.Xna.Framework.Graphics.DefaultColorProcessors.ZeroTransparentPixels
+Microsoft.Xna.Framework.Graphics.DepthFormat :: Field static Microsoft.Xna.Framework.Graphics.DepthFormat.None
+Microsoft.Xna.Framework.Graphics.DepthStencilState :: Field static Microsoft.Xna.Framework.Graphics.DepthStencilState.Default
+Microsoft.Xna.Framework.Graphics.DepthStencilState :: Field static Microsoft.Xna.Framework.Graphics.DepthStencilState.None
+Microsoft.Xna.Framework.Graphics.DisplayMode :: Property Microsoft.Xna.Framework.Graphics.DisplayMode.Height
+Microsoft.Xna.Framework.Graphics.DisplayMode :: Property Microsoft.Xna.Framework.Graphics.DisplayMode.Width
+Microsoft.Xna.Framework.Graphics.Effect :: Property Microsoft.Xna.Framework.Graphics.Effect.CurrentTechnique
+Microsoft.Xna.Framework.Graphics.Effect :: Property Microsoft.Xna.Framework.Graphics.Effect.Parameters
+Microsoft.Xna.Framework.Graphics.EffectParameter :: Method Microsoft.Xna.Framework.Graphics.EffectParameter.SetValue(float)
+Microsoft.Xna.Framework.Graphics.EffectParameter :: Method Microsoft.Xna.Framework.Graphics.EffectParameter.SetValue(int)
+Microsoft.Xna.Framework.Graphics.EffectParameter :: Method Microsoft.Xna.Framework.Graphics.EffectParameter.SetValue(Microsoft.Xna.Framework.Graphics.Texture)
+Microsoft.Xna.Framework.Graphics.EffectParameter :: Method Microsoft.Xna.Framework.Graphics.EffectParameter.SetValue(Microsoft.Xna.Framework.Matrix)
+Microsoft.Xna.Framework.Graphics.EffectParameter :: Method Microsoft.Xna.Framework.Graphics.EffectParameter.SetValue(Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Graphics.EffectParameter :: Method Microsoft.Xna.Framework.Graphics.EffectParameter.SetValue(Microsoft.Xna.Framework.Vector4)
+Microsoft.Xna.Framework.Graphics.EffectParameterCollection :: Property Microsoft.Xna.Framework.Graphics.EffectParameterCollection.this[string]
+Microsoft.Xna.Framework.Graphics.EffectPass :: Method Microsoft.Xna.Framework.Graphics.EffectPass.Apply()
+Microsoft.Xna.Framework.Graphics.EffectTechnique :: Property Microsoft.Xna.Framework.Graphics.EffectTechnique.Passes
+Microsoft.Xna.Framework.Graphics.GraphicsAdapter :: Property Microsoft.Xna.Framework.Graphics.GraphicsAdapter.CurrentDisplayMode
+Microsoft.Xna.Framework.Graphics.GraphicsAdapter :: Property static Microsoft.Xna.Framework.Graphics.GraphicsAdapter.DefaultAdapter
+Microsoft.Xna.Framework.Graphics.GraphicsDevice :: Event Microsoft.Xna.Framework.Graphics.GraphicsDevice.DeviceReset
+Microsoft.Xna.Framework.Graphics.GraphicsDevice :: Method Microsoft.Xna.Framework.Graphics.GraphicsDevice.Clear(Microsoft.Xna.Framework.Color)
+Microsoft.Xna.Framework.Graphics.GraphicsDevice :: Method Microsoft.Xna.Framework.Graphics.GraphicsDevice.DrawUserIndexedPrimitives<T>(Microsoft.Xna.Framework.Graphics.PrimitiveType, T[], int, int, short[], int, int)
+Microsoft.Xna.Framework.Graphics.GraphicsDevice :: Method Microsoft.Xna.Framework.Graphics.GraphicsDevice.SetRenderTarget(Microsoft.Xna.Framework.Graphics.RenderTarget2D)
+Microsoft.Xna.Framework.Graphics.GraphicsDevice :: Property Microsoft.Xna.Framework.Graphics.GraphicsDevice.BlendState
+Microsoft.Xna.Framework.Graphics.GraphicsDevice :: Property Microsoft.Xna.Framework.Graphics.GraphicsDevice.DepthStencilState
+Microsoft.Xna.Framework.Graphics.GraphicsDevice :: Property Microsoft.Xna.Framework.Graphics.GraphicsDevice.PresentationParameters
+Microsoft.Xna.Framework.Graphics.GraphicsDevice :: Property Microsoft.Xna.Framework.Graphics.GraphicsDevice.RasterizerState
+Microsoft.Xna.Framework.Graphics.GraphicsDevice :: Property Microsoft.Xna.Framework.Graphics.GraphicsDevice.SamplerStates
+Microsoft.Xna.Framework.Graphics.GraphicsDevice :: Property Microsoft.Xna.Framework.Graphics.GraphicsDevice.ScissorRectangle
+Microsoft.Xna.Framework.Graphics.GraphicsDevice :: Property Microsoft.Xna.Framework.Graphics.GraphicsDevice.Textures
+Microsoft.Xna.Framework.Graphics.GraphicsDevice :: Property Microsoft.Xna.Framework.Graphics.GraphicsDevice.Viewport
+Microsoft.Xna.Framework.Graphics.GraphicsProfile :: Field static Microsoft.Xna.Framework.Graphics.GraphicsProfile.HiDef
+Microsoft.Xna.Framework.Graphics.GraphicsResource :: Method Microsoft.Xna.Framework.Graphics.GraphicsResource.Dispose()
+Microsoft.Xna.Framework.Graphics.GraphicsResource :: Property Microsoft.Xna.Framework.Graphics.GraphicsResource.GraphicsDevice
+Microsoft.Xna.Framework.Graphics.GraphicsResource :: Property Microsoft.Xna.Framework.Graphics.GraphicsResource.IsDisposed
+Microsoft.Xna.Framework.Graphics.PresentationParameters :: Property Microsoft.Xna.Framework.Graphics.PresentationParameters.BackBufferHeight
+Microsoft.Xna.Framework.Graphics.PresentationParameters :: Property Microsoft.Xna.Framework.Graphics.PresentationParameters.BackBufferWidth
+Microsoft.Xna.Framework.Graphics.PrimitiveType :: Field static Microsoft.Xna.Framework.Graphics.PrimitiveType.TriangleList
+Microsoft.Xna.Framework.Graphics.RasterizerState :: Field static Microsoft.Xna.Framework.Graphics.RasterizerState.CullNone
+Microsoft.Xna.Framework.Graphics.RasterizerState :: Method Microsoft.Xna.Framework.Graphics.RasterizerState.RasterizerState()
+Microsoft.Xna.Framework.Graphics.RasterizerState :: Property Microsoft.Xna.Framework.Graphics.RasterizerState.CullMode
+Microsoft.Xna.Framework.Graphics.RasterizerState :: Property Microsoft.Xna.Framework.Graphics.RasterizerState.ScissorTestEnable
+Microsoft.Xna.Framework.Graphics.RenderTarget2D :: Method Microsoft.Xna.Framework.Graphics.RenderTarget2D.RenderTarget2D(Microsoft.Xna.Framework.Graphics.GraphicsDevice, int, int, bool, Microsoft.Xna.Framework.Graphics.SurfaceFormat, Microsoft.Xna.Framework.Graphics.DepthFormat, int, Microsoft.Xna.Framework.Graphics.RenderTargetUsage)
+Microsoft.Xna.Framework.Graphics.RenderTarget2D :: Method Microsoft.Xna.Framework.Graphics.RenderTarget2D.RenderTarget2D(Microsoft.Xna.Framework.Graphics.GraphicsDevice, int, int)
+Microsoft.Xna.Framework.Graphics.RenderTargetUsage :: Field static Microsoft.Xna.Framework.Graphics.RenderTargetUsage.DiscardContents
+Microsoft.Xna.Framework.Graphics.RenderTargetUsage :: Field static Microsoft.Xna.Framework.Graphics.RenderTargetUsage.PreserveContents
+Microsoft.Xna.Framework.Graphics.SamplerState :: Field static Microsoft.Xna.Framework.Graphics.SamplerState.AnisotropicClamp
+Microsoft.Xna.Framework.Graphics.SamplerState :: Field static Microsoft.Xna.Framework.Graphics.SamplerState.AnisotropicWrap
+Microsoft.Xna.Framework.Graphics.SamplerState :: Field static Microsoft.Xna.Framework.Graphics.SamplerState.LinearClamp
+Microsoft.Xna.Framework.Graphics.SamplerState :: Field static Microsoft.Xna.Framework.Graphics.SamplerState.PointClamp
+Microsoft.Xna.Framework.Graphics.SamplerState :: Field static Microsoft.Xna.Framework.Graphics.SamplerState.PointWrap
+Microsoft.Xna.Framework.Graphics.SamplerStateCollection :: Property Microsoft.Xna.Framework.Graphics.SamplerStateCollection.this[int]
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.Begin(Microsoft.Xna.Framework.Graphics.SpriteSortMode, Microsoft.Xna.Framework.Graphics.BlendState, Microsoft.Xna.Framework.Graphics.SamplerState, Microsoft.Xna.Framework.Graphics.DepthStencilState, Microsoft.Xna.Framework.Graphics.RasterizerState, Microsoft.Xna.Framework.Graphics.Effect, Microsoft.Xna.Framework.Matrix?)
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.Draw(Microsoft.Xna.Framework.Graphics.Texture2D, Microsoft.Xna.Framework.Rectangle, Microsoft.Xna.Framework.Color)
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.Draw(Microsoft.Xna.Framework.Graphics.Texture2D, Microsoft.Xna.Framework.Rectangle, Microsoft.Xna.Framework.Rectangle?, Microsoft.Xna.Framework.Color, float, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Graphics.SpriteEffects, float)
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.Draw(Microsoft.Xna.Framework.Graphics.Texture2D, Microsoft.Xna.Framework.Rectangle, Microsoft.Xna.Framework.Rectangle?, Microsoft.Xna.Framework.Color)
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.Draw(Microsoft.Xna.Framework.Graphics.Texture2D, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Color)
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.Draw(Microsoft.Xna.Framework.Graphics.Texture2D, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Rectangle?, Microsoft.Xna.Framework.Color, float, Microsoft.Xna.Framework.Vector2, float, Microsoft.Xna.Framework.Graphics.SpriteEffects, float)
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.Draw(Microsoft.Xna.Framework.Graphics.Texture2D, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Rectangle?, Microsoft.Xna.Framework.Color, float, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Graphics.SpriteEffects, float)
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.Draw(Microsoft.Xna.Framework.Graphics.Texture2D, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Rectangle?, Microsoft.Xna.Framework.Color)
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.DrawString(Microsoft.Xna.Framework.Graphics.SpriteFont, string, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Color, float, Microsoft.Xna.Framework.Vector2, float, Microsoft.Xna.Framework.Graphics.SpriteEffects, float)
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.DrawString(Microsoft.Xna.Framework.Graphics.SpriteFont, string, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Color, float, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Graphics.SpriteEffects, float)
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.DrawString(Microsoft.Xna.Framework.Graphics.SpriteFont, string, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Color)
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.End()
+Microsoft.Xna.Framework.Graphics.SpriteBatch :: Method Microsoft.Xna.Framework.Graphics.SpriteBatch.SpriteBatch(Microsoft.Xna.Framework.Graphics.GraphicsDevice)
+Microsoft.Xna.Framework.Graphics.SpriteEffects :: Field static Microsoft.Xna.Framework.Graphics.SpriteEffects.FlipHorizontally
+Microsoft.Xna.Framework.Graphics.SpriteEffects :: Field static Microsoft.Xna.Framework.Graphics.SpriteEffects.FlipVertically
+Microsoft.Xna.Framework.Graphics.SpriteEffects :: Field static Microsoft.Xna.Framework.Graphics.SpriteEffects.None
+Microsoft.Xna.Framework.Graphics.SpriteFont :: Method Microsoft.Xna.Framework.Graphics.SpriteFont.GetGlyphs()
+Microsoft.Xna.Framework.Graphics.SpriteFont :: Method Microsoft.Xna.Framework.Graphics.SpriteFont.MeasureString(string)
+Microsoft.Xna.Framework.Graphics.SpriteFont :: Property Microsoft.Xna.Framework.Graphics.SpriteFont.Characters
+Microsoft.Xna.Framework.Graphics.SpriteFont :: Property Microsoft.Xna.Framework.Graphics.SpriteFont.DefaultCharacter
+Microsoft.Xna.Framework.Graphics.SpriteFont :: Property Microsoft.Xna.Framework.Graphics.SpriteFont.LineSpacing
+Microsoft.Xna.Framework.Graphics.SpriteFont :: Property Microsoft.Xna.Framework.Graphics.SpriteFont.Spacing
+Microsoft.Xna.Framework.Graphics.SpriteFont :: Property Microsoft.Xna.Framework.Graphics.SpriteFont.Texture
+Microsoft.Xna.Framework.Graphics.SpriteFont.Glyph :: Field Microsoft.Xna.Framework.Graphics.SpriteFont.Glyph.BoundsInTexture
+Microsoft.Xna.Framework.Graphics.SpriteFont.Glyph :: Field Microsoft.Xna.Framework.Graphics.SpriteFont.Glyph.Cropping
+Microsoft.Xna.Framework.Graphics.SpriteFont.Glyph :: Field Microsoft.Xna.Framework.Graphics.SpriteFont.Glyph.LeftSideBearing
+Microsoft.Xna.Framework.Graphics.SpriteFont.Glyph :: Field Microsoft.Xna.Framework.Graphics.SpriteFont.Glyph.RightSideBearing
+Microsoft.Xna.Framework.Graphics.SpriteFont.Glyph :: Field Microsoft.Xna.Framework.Graphics.SpriteFont.Glyph.Width
+Microsoft.Xna.Framework.Graphics.SpriteSortMode :: Field static Microsoft.Xna.Framework.Graphics.SpriteSortMode.Deferred
+Microsoft.Xna.Framework.Graphics.SpriteSortMode :: Field static Microsoft.Xna.Framework.Graphics.SpriteSortMode.Immediate
+Microsoft.Xna.Framework.Graphics.SurfaceFormat :: Field static Microsoft.Xna.Framework.Graphics.SurfaceFormat.Color
+Microsoft.Xna.Framework.Graphics.Texture :: Property Microsoft.Xna.Framework.Graphics.Texture.LevelCount
+Microsoft.Xna.Framework.Graphics.Texture2D :: Method Microsoft.Xna.Framework.Graphics.Texture2D.GetData<T>(int, Microsoft.Xna.Framework.Rectangle?, T[], int, int)
+Microsoft.Xna.Framework.Graphics.Texture2D :: Method Microsoft.Xna.Framework.Graphics.Texture2D.SetData<T>(int, Microsoft.Xna.Framework.Rectangle?, T[], int, int)
+Microsoft.Xna.Framework.Graphics.Texture2D :: Method Microsoft.Xna.Framework.Graphics.Texture2D.SetData<T>(T[])
+Microsoft.Xna.Framework.Graphics.Texture2D :: Method Microsoft.Xna.Framework.Graphics.Texture2D.Texture2D(Microsoft.Xna.Framework.Graphics.GraphicsDevice, int, int, bool, Microsoft.Xna.Framework.Graphics.SurfaceFormat)
+Microsoft.Xna.Framework.Graphics.Texture2D :: Method Microsoft.Xna.Framework.Graphics.Texture2D.Texture2D(Microsoft.Xna.Framework.Graphics.GraphicsDevice, int, int)
+Microsoft.Xna.Framework.Graphics.Texture2D :: Method static Microsoft.Xna.Framework.Graphics.Texture2D.FromStream(Microsoft.Xna.Framework.Graphics.GraphicsDevice, System.IO.Stream, System.Action<byte[]>)
+Microsoft.Xna.Framework.Graphics.Texture2D :: Method static Microsoft.Xna.Framework.Graphics.Texture2D.FromStream(Microsoft.Xna.Framework.Graphics.GraphicsDevice, System.IO.Stream)
+Microsoft.Xna.Framework.Graphics.Texture2D :: Property Microsoft.Xna.Framework.Graphics.Texture2D.Height
+Microsoft.Xna.Framework.Graphics.Texture2D :: Property Microsoft.Xna.Framework.Graphics.Texture2D.Width
+Microsoft.Xna.Framework.Graphics.TextureCollection :: Property Microsoft.Xna.Framework.Graphics.TextureCollection.this[int]
+Microsoft.Xna.Framework.Graphics.VertexDeclaration :: Method Microsoft.Xna.Framework.Graphics.VertexDeclaration.VertexDeclaration(params Microsoft.Xna.Framework.Graphics.VertexElement[])
+Microsoft.Xna.Framework.Graphics.VertexElement :: Method Microsoft.Xna.Framework.Graphics.VertexElement.VertexElement(int, Microsoft.Xna.Framework.Graphics.VertexElementFormat, Microsoft.Xna.Framework.Graphics.VertexElementUsage, int)
+Microsoft.Xna.Framework.Graphics.VertexElementFormat :: Field static Microsoft.Xna.Framework.Graphics.VertexElementFormat.Color
+Microsoft.Xna.Framework.Graphics.VertexElementFormat :: Field static Microsoft.Xna.Framework.Graphics.VertexElementFormat.Vector2
+Microsoft.Xna.Framework.Graphics.VertexElementUsage :: Field static Microsoft.Xna.Framework.Graphics.VertexElementUsage.Color
+Microsoft.Xna.Framework.Graphics.VertexElementUsage :: Field static Microsoft.Xna.Framework.Graphics.VertexElementUsage.Position
+Microsoft.Xna.Framework.Graphics.VertexElementUsage :: Field static Microsoft.Xna.Framework.Graphics.VertexElementUsage.TextureCoordinate
+Microsoft.Xna.Framework.Graphics.Viewport :: Property Microsoft.Xna.Framework.Graphics.Viewport.Bounds
+Microsoft.Xna.Framework.Graphics.Viewport :: Property Microsoft.Xna.Framework.Graphics.Viewport.Height
+Microsoft.Xna.Framework.Graphics.Viewport :: Property Microsoft.Xna.Framework.Graphics.Viewport.Width
+Microsoft.Xna.Framework.GraphicsDeviceManager :: Method Microsoft.Xna.Framework.GraphicsDeviceManager.ApplyChanges()
+Microsoft.Xna.Framework.GraphicsDeviceManager :: Method Microsoft.Xna.Framework.GraphicsDeviceManager.GraphicsDeviceManager(Microsoft.Xna.Framework.Game)
+Microsoft.Xna.Framework.GraphicsDeviceManager :: Property Microsoft.Xna.Framework.GraphicsDeviceManager.GraphicsDevice
+Microsoft.Xna.Framework.GraphicsDeviceManager :: Property Microsoft.Xna.Framework.GraphicsDeviceManager.GraphicsProfile
+Microsoft.Xna.Framework.GraphicsDeviceManager :: Property Microsoft.Xna.Framework.GraphicsDeviceManager.PreferredBackBufferHeight
+Microsoft.Xna.Framework.GraphicsDeviceManager :: Property Microsoft.Xna.Framework.GraphicsDeviceManager.PreferredBackBufferWidth
+Microsoft.Xna.Framework.GraphicsDeviceManager :: Property Microsoft.Xna.Framework.GraphicsDeviceManager.SynchronizeWithVerticalRetrace
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.A
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.B
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.Back
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.BigButton
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.DPadDown
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.DPadLeft
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.DPadRight
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.DPadUp
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.LeftShoulder
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.LeftStick
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.LeftTrigger
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.RightShoulder
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.RightStick
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.RightTrigger
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.Start
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.X
+Microsoft.Xna.Framework.Input.Buttons :: Field static Microsoft.Xna.Framework.Input.Buttons.Y
+Microsoft.Xna.Framework.Input.ButtonState :: Field static Microsoft.Xna.Framework.Input.ButtonState.Pressed
+Microsoft.Xna.Framework.Input.ButtonState :: Field static Microsoft.Xna.Framework.Input.ButtonState.Released
+Microsoft.Xna.Framework.Input.GamePad :: Method static Microsoft.Xna.Framework.Input.GamePad.GetState(int)
+Microsoft.Xna.Framework.Input.GamePadButtons :: Method Microsoft.Xna.Framework.Input.GamePadButtons.GamePadButtons(Microsoft.Xna.Framework.Input.Buttons)
+Microsoft.Xna.Framework.Input.GamePadDPad :: Method Microsoft.Xna.Framework.Input.GamePadDPad.GamePadDPad(Microsoft.Xna.Framework.Input.ButtonState, Microsoft.Xna.Framework.Input.ButtonState, Microsoft.Xna.Framework.Input.ButtonState, Microsoft.Xna.Framework.Input.ButtonState)
+Microsoft.Xna.Framework.Input.GamePadDPad :: Property Microsoft.Xna.Framework.Input.GamePadDPad.Down
+Microsoft.Xna.Framework.Input.GamePadDPad :: Property Microsoft.Xna.Framework.Input.GamePadDPad.Left
+Microsoft.Xna.Framework.Input.GamePadDPad :: Property Microsoft.Xna.Framework.Input.GamePadDPad.Right
+Microsoft.Xna.Framework.Input.GamePadDPad :: Property Microsoft.Xna.Framework.Input.GamePadDPad.Up
+Microsoft.Xna.Framework.Input.GamePadState :: Method Microsoft.Xna.Framework.Input.GamePadState.GamePadState(Microsoft.Xna.Framework.Input.GamePadThumbSticks, Microsoft.Xna.Framework.Input.GamePadTriggers, Microsoft.Xna.Framework.Input.GamePadButtons, Microsoft.Xna.Framework.Input.GamePadDPad)
+Microsoft.Xna.Framework.Input.GamePadState :: Method Microsoft.Xna.Framework.Input.GamePadState.IsButtonDown(Microsoft.Xna.Framework.Input.Buttons)
+Microsoft.Xna.Framework.Input.GamePadState :: Method Microsoft.Xna.Framework.Input.GamePadState.IsButtonUp(Microsoft.Xna.Framework.Input.Buttons)
+Microsoft.Xna.Framework.Input.GamePadState :: Property Microsoft.Xna.Framework.Input.GamePadState.DPad
+Microsoft.Xna.Framework.Input.GamePadState :: Property Microsoft.Xna.Framework.Input.GamePadState.IsConnected
+Microsoft.Xna.Framework.Input.GamePadState :: Property Microsoft.Xna.Framework.Input.GamePadState.ThumbSticks
+Microsoft.Xna.Framework.Input.GamePadState :: Property Microsoft.Xna.Framework.Input.GamePadState.Triggers
+Microsoft.Xna.Framework.Input.GamePadThumbSticks :: Method Microsoft.Xna.Framework.Input.GamePadThumbSticks.GamePadThumbSticks(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Input.GamePadThumbSticks :: Property Microsoft.Xna.Framework.Input.GamePadThumbSticks.Left
+Microsoft.Xna.Framework.Input.GamePadThumbSticks :: Property Microsoft.Xna.Framework.Input.GamePadThumbSticks.Right
+Microsoft.Xna.Framework.Input.GamePadTriggers :: Method Microsoft.Xna.Framework.Input.GamePadTriggers.GamePadTriggers(float, float)
+Microsoft.Xna.Framework.Input.GamePadTriggers :: Property Microsoft.Xna.Framework.Input.GamePadTriggers.Left
+Microsoft.Xna.Framework.Input.GamePadTriggers :: Property Microsoft.Xna.Framework.Input.GamePadTriggers.Right
+Microsoft.Xna.Framework.Input.Keyboard :: Method static Microsoft.Xna.Framework.Input.Keyboard.GetState()
+Microsoft.Xna.Framework.Input.KeyboardState :: Method Microsoft.Xna.Framework.Input.KeyboardState.GetPressedKeys()
+Microsoft.Xna.Framework.Input.KeyboardState :: Method Microsoft.Xna.Framework.Input.KeyboardState.IsKeyDown(Microsoft.Xna.Framework.Input.Keys)
+Microsoft.Xna.Framework.Input.KeyboardState :: Method Microsoft.Xna.Framework.Input.KeyboardState.IsKeyUp(Microsoft.Xna.Framework.Input.Keys)
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.A
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Add
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Back
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.C
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.D
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.D0
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Decimal
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Delete
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Down
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.E
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Enter
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Escape
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.F1
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.F2
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.F3
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.F4
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.F5
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.F6
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.F9
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Home
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Insert
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Left
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.LeftControl
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.LeftShift
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.M
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.NumPad0
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.NumPad1
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.NumPad2
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.NumPad4
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.NumPad5
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.NumPad6
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.NumPad7
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.NumPad8
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.NumPad9
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.OemComma
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.OemPeriod
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.OemTilde
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Q
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.R
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Right
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.S
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Space
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Subtract
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Up
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.W
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.X
+Microsoft.Xna.Framework.Input.Keys :: Field static Microsoft.Xna.Framework.Input.Keys.Z
+Microsoft.Xna.Framework.Input.Mouse :: Method static Microsoft.Xna.Framework.Input.Mouse.GetState()
+Microsoft.Xna.Framework.Input.MouseState :: Property Microsoft.Xna.Framework.Input.MouseState.LeftButton
+Microsoft.Xna.Framework.Input.MouseState :: Property Microsoft.Xna.Framework.Input.MouseState.MiddleButton
+Microsoft.Xna.Framework.Input.MouseState :: Property Microsoft.Xna.Framework.Input.MouseState.RightButton
+Microsoft.Xna.Framework.Input.MouseState :: Property Microsoft.Xna.Framework.Input.MouseState.ScrollWheelValue
+Microsoft.Xna.Framework.Input.MouseState :: Property Microsoft.Xna.Framework.Input.MouseState.X
+Microsoft.Xna.Framework.Input.MouseState :: Property Microsoft.Xna.Framework.Input.MouseState.Y
+Microsoft.Xna.Framework.MathHelper :: Method static Microsoft.Xna.Framework.MathHelper.Clamp(float, float, float)
+Microsoft.Xna.Framework.MathHelper :: Method static Microsoft.Xna.Framework.MathHelper.Clamp(int, int, int)
+Microsoft.Xna.Framework.MathHelper :: Method static Microsoft.Xna.Framework.MathHelper.Lerp(float, float, float)
+Microsoft.Xna.Framework.MathHelper :: Method static Microsoft.Xna.Framework.MathHelper.Max(float, float)
+Microsoft.Xna.Framework.MathHelper :: Method static Microsoft.Xna.Framework.MathHelper.Max(int, int)
+Microsoft.Xna.Framework.MathHelper :: Method static Microsoft.Xna.Framework.MathHelper.Min(float, float)
+Microsoft.Xna.Framework.MathHelper :: Method static Microsoft.Xna.Framework.MathHelper.Min(int, int)
+Microsoft.Xna.Framework.MathHelper :: Method static Microsoft.Xna.Framework.MathHelper.ToDegrees(float)
+Microsoft.Xna.Framework.MathHelper :: Method static Microsoft.Xna.Framework.MathHelper.ToRadians(float)
+Microsoft.Xna.Framework.Matrix :: Field Microsoft.Xna.Framework.Matrix.M11
+Microsoft.Xna.Framework.Matrix :: Field Microsoft.Xna.Framework.Matrix.M41
+Microsoft.Xna.Framework.Matrix :: Method static Microsoft.Xna.Framework.Matrix.CreateOrthographicOffCenter(float, float, float, float, float, float)
+Microsoft.Xna.Framework.Matrix :: Method static Microsoft.Xna.Framework.Matrix.CreateScale(float, float, float)
+Microsoft.Xna.Framework.Matrix :: Method static Microsoft.Xna.Framework.Matrix.CreateScale(float)
+Microsoft.Xna.Framework.Matrix :: Method static Microsoft.Xna.Framework.Matrix.CreateScale(Microsoft.Xna.Framework.Vector3)
+Microsoft.Xna.Framework.Matrix :: Method static Microsoft.Xna.Framework.Matrix.CreateTranslation(float, float, float)
+Microsoft.Xna.Framework.Matrix :: Method static Microsoft.Xna.Framework.Matrix.CreateTranslation(Microsoft.Xna.Framework.Vector3)
+Microsoft.Xna.Framework.Matrix :: Method static Microsoft.Xna.Framework.Matrix.operator *(Microsoft.Xna.Framework.Matrix, Microsoft.Xna.Framework.Matrix)
+Microsoft.Xna.Framework.Matrix :: Property static Microsoft.Xna.Framework.Matrix.Identity
+Microsoft.Xna.Framework.Point :: Field Microsoft.Xna.Framework.Point.X
+Microsoft.Xna.Framework.Point :: Field Microsoft.Xna.Framework.Point.Y
+Microsoft.Xna.Framework.Point :: Method Microsoft.Xna.Framework.Point.Point(int, int)
+Microsoft.Xna.Framework.Point :: Method Microsoft.Xna.Framework.Point.ToVector2()
+Microsoft.Xna.Framework.Point :: Method static Microsoft.Xna.Framework.Point.operator -(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point)
+Microsoft.Xna.Framework.Point :: Method static Microsoft.Xna.Framework.Point.operator !=(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point)
+Microsoft.Xna.Framework.Point :: Method static Microsoft.Xna.Framework.Point.operator +(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point)
+Microsoft.Xna.Framework.Point :: Method static Microsoft.Xna.Framework.Point.operator ==(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point)
+Microsoft.Xna.Framework.Point :: Property static Microsoft.Xna.Framework.Point.Zero
+Microsoft.Xna.Framework.Rectangle :: Field Microsoft.Xna.Framework.Rectangle.Height
+Microsoft.Xna.Framework.Rectangle :: Field Microsoft.Xna.Framework.Rectangle.Width
+Microsoft.Xna.Framework.Rectangle :: Field Microsoft.Xna.Framework.Rectangle.X
+Microsoft.Xna.Framework.Rectangle :: Field Microsoft.Xna.Framework.Rectangle.Y
+Microsoft.Xna.Framework.Rectangle :: Method Microsoft.Xna.Framework.Rectangle.Contains(float, float)
+Microsoft.Xna.Framework.Rectangle :: Method Microsoft.Xna.Framework.Rectangle.Contains(int, int)
+Microsoft.Xna.Framework.Rectangle :: Method Microsoft.Xna.Framework.Rectangle.Contains(Microsoft.Xna.Framework.Point)
+Microsoft.Xna.Framework.Rectangle :: Method Microsoft.Xna.Framework.Rectangle.Contains(Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Rectangle :: Method Microsoft.Xna.Framework.Rectangle.Intersects(Microsoft.Xna.Framework.Rectangle)
+Microsoft.Xna.Framework.Rectangle :: Method Microsoft.Xna.Framework.Rectangle.Offset(Microsoft.Xna.Framework.Point)
+Microsoft.Xna.Framework.Rectangle :: Method Microsoft.Xna.Framework.Rectangle.Rectangle()
+Microsoft.Xna.Framework.Rectangle :: Method Microsoft.Xna.Framework.Rectangle.Rectangle(int, int, int, int)
+Microsoft.Xna.Framework.Rectangle :: Method static Microsoft.Xna.Framework.Rectangle.Intersect(Microsoft.Xna.Framework.Rectangle, Microsoft.Xna.Framework.Rectangle)
+Microsoft.Xna.Framework.Rectangle :: Method static Microsoft.Xna.Framework.Rectangle.operator !=(Microsoft.Xna.Framework.Rectangle, Microsoft.Xna.Framework.Rectangle)
+Microsoft.Xna.Framework.Rectangle :: Method static Microsoft.Xna.Framework.Rectangle.operator ==(Microsoft.Xna.Framework.Rectangle, Microsoft.Xna.Framework.Rectangle)
+Microsoft.Xna.Framework.Rectangle :: Property Microsoft.Xna.Framework.Rectangle.Bottom
+Microsoft.Xna.Framework.Rectangle :: Property Microsoft.Xna.Framework.Rectangle.Center
+Microsoft.Xna.Framework.Rectangle :: Property Microsoft.Xna.Framework.Rectangle.IsEmpty
+Microsoft.Xna.Framework.Rectangle :: Property Microsoft.Xna.Framework.Rectangle.Left
+Microsoft.Xna.Framework.Rectangle :: Property Microsoft.Xna.Framework.Rectangle.Location
+Microsoft.Xna.Framework.Rectangle :: Property Microsoft.Xna.Framework.Rectangle.Right
+Microsoft.Xna.Framework.Rectangle :: Property Microsoft.Xna.Framework.Rectangle.Top
+Microsoft.Xna.Framework.Rectangle :: Property static Microsoft.Xna.Framework.Rectangle.Empty
+Microsoft.Xna.Framework.Vector2 :: Field Microsoft.Xna.Framework.Vector2.X
+Microsoft.Xna.Framework.Vector2 :: Field Microsoft.Xna.Framework.Vector2.Y
+Microsoft.Xna.Framework.Vector2 :: Method Microsoft.Xna.Framework.Vector2.Equals(Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Vector2 :: Method Microsoft.Xna.Framework.Vector2.Length()
+Microsoft.Xna.Framework.Vector2 :: Method Microsoft.Xna.Framework.Vector2.LengthSquared()
+Microsoft.Xna.Framework.Vector2 :: Method Microsoft.Xna.Framework.Vector2.Normalize()
+Microsoft.Xna.Framework.Vector2 :: Method Microsoft.Xna.Framework.Vector2.ToPoint()
+Microsoft.Xna.Framework.Vector2 :: Method Microsoft.Xna.Framework.Vector2.Vector2(float, float)
+Microsoft.Xna.Framework.Vector2 :: Method Microsoft.Xna.Framework.Vector2.Vector2(float)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.Distance(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.DistanceSquared(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.Dot(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.Lerp(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2, float)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.Normalize(Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.operator -(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.operator -(Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.operator !=(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.operator *(float, Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.operator *(Microsoft.Xna.Framework.Vector2, float)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.operator *(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.operator /(Microsoft.Xna.Framework.Vector2, float)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.operator +(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.operator ==(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2)
+Microsoft.Xna.Framework.Vector2 :: Method static Microsoft.Xna.Framework.Vector2.Transform(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Matrix)
+Microsoft.Xna.Framework.Vector2 :: Property static Microsoft.Xna.Framework.Vector2.One
+Microsoft.Xna.Framework.Vector2 :: Property static Microsoft.Xna.Framework.Vector2.Zero
+Microsoft.Xna.Framework.Vector3 :: Field Microsoft.Xna.Framework.Vector3.X
+Microsoft.Xna.Framework.Vector3 :: Field Microsoft.Xna.Framework.Vector3.Y
+Microsoft.Xna.Framework.Vector3 :: Field Microsoft.Xna.Framework.Vector3.Z
+Microsoft.Xna.Framework.Vector3 :: Method Microsoft.Xna.Framework.Vector3.Length()
+Microsoft.Xna.Framework.Vector3 :: Method Microsoft.Xna.Framework.Vector3.Normalize()
+Microsoft.Xna.Framework.Vector3 :: Method Microsoft.Xna.Framework.Vector3.Vector3(float, float, float)
+Microsoft.Xna.Framework.Vector3 :: Method Microsoft.Xna.Framework.Vector3.Vector3(Microsoft.Xna.Framework.Vector2, float)
+Microsoft.Xna.Framework.Vector3 :: Method static Microsoft.Xna.Framework.Vector3.Lerp(Microsoft.Xna.Framework.Vector3, Microsoft.Xna.Framework.Vector3, float)
+Microsoft.Xna.Framework.Vector3 :: Method static Microsoft.Xna.Framework.Vector3.operator -(Microsoft.Xna.Framework.Vector3, Microsoft.Xna.Framework.Vector3)
+Microsoft.Xna.Framework.Vector3 :: Method static Microsoft.Xna.Framework.Vector3.operator !=(Microsoft.Xna.Framework.Vector3, Microsoft.Xna.Framework.Vector3)
+Microsoft.Xna.Framework.Vector3 :: Method static Microsoft.Xna.Framework.Vector3.operator *(Microsoft.Xna.Framework.Vector3, float)
+Microsoft.Xna.Framework.Vector3 :: Method static Microsoft.Xna.Framework.Vector3.operator /(Microsoft.Xna.Framework.Vector3, float)
+Microsoft.Xna.Framework.Vector3 :: Method static Microsoft.Xna.Framework.Vector3.operator +(Microsoft.Xna.Framework.Vector3, Microsoft.Xna.Framework.Vector3)
+Microsoft.Xna.Framework.Vector3 :: Method static Microsoft.Xna.Framework.Vector3.operator ==(Microsoft.Xna.Framework.Vector3, Microsoft.Xna.Framework.Vector3)
+Microsoft.Xna.Framework.Vector3 :: Property static Microsoft.Xna.Framework.Vector3.Zero
+Microsoft.Xna.Framework.Vector4 :: Method Microsoft.Xna.Framework.Vector4.Vector4(float, float, float, float)
+MonoGame.Extended.BitmapFonts.BitmapFont :: Method MonoGame.Extended.BitmapFonts.BitmapFont.MeasureString(string)
+MonoGame.Extended.BitmapFonts.BitmapFont :: Property MonoGame.Extended.BitmapFonts.BitmapFont.LineHeight
+MonoGame.Extended.BitmapFonts.BitmapFontExtensions :: Method static MonoGame.Extended.BitmapFonts.BitmapFontExtensions.DrawString(Microsoft.Xna.Framework.Graphics.SpriteBatch, MonoGame.Extended.BitmapFonts.BitmapFont, string, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Color, float, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Graphics.SpriteEffects, float, Microsoft.Xna.Framework.Rectangle?)
+MonoGame.Extended.BitmapFonts.BitmapFontExtensions :: Method static MonoGame.Extended.BitmapFonts.BitmapFontExtensions.DrawString(Microsoft.Xna.Framework.Graphics.SpriteBatch, MonoGame.Extended.BitmapFonts.BitmapFont, string, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Color, Microsoft.Xna.Framework.Rectangle?)
+MonoGame.Extended.SizeF :: Field MonoGame.Extended.SizeF.Height
+NVorbis.Contracts.ITagData :: Method NVorbis.Contracts.ITagData.GetTagSingle(string, bool)
+NVorbis.VorbisReader :: Method NVorbis.VorbisReader.ReadSamples(float[], int, int)
+NVorbis.VorbisReader :: Method NVorbis.VorbisReader.SeekTo(long, System.IO.SeekOrigin)
+NVorbis.VorbisReader :: Method NVorbis.VorbisReader.VorbisReader(System.IO.Stream, bool)
+NVorbis.VorbisReader :: Property NVorbis.VorbisReader.Channels
+NVorbis.VorbisReader :: Property NVorbis.VorbisReader.SamplePosition
+NVorbis.VorbisReader :: Property NVorbis.VorbisReader.SampleRate
+NVorbis.VorbisReader :: Property NVorbis.VorbisReader.Tags
+object :: Method object.Equals(object?)
+object :: Method object.GetHashCode()
+object :: Method object.GetType()
+object :: Method object.Object()
+object :: Method object.ToString()
+object :: Method static object.ReferenceEquals(object?, object?)
+OVERRIDE Microsoft.Xna.Framework.Game.Draw(Microsoft.Xna.Framework.GameTime) in Game1
+OVERRIDE Microsoft.Xna.Framework.Game.Initialize() in Game1
+OVERRIDE Microsoft.Xna.Framework.Game.LoadContent() in Game1
+OVERRIDE Microsoft.Xna.Framework.Game.Update(Microsoft.Xna.Framework.GameTime) in Game1
+OVERRIDE Microsoft.Xna.Framework.IUpdateable.Update(Microsoft.Xna.Framework.GameTime) in InputHandler
+OVERRIDE object.Equals(object?) in Box
+OVERRIDE object.GetHashCode() in Box
+OVERRIDE object.ToString() in AtlasEntry
+short :: Field static short.MaxValue
+short :: Field static short.MinValue
+short :: Method static short.TryParse(string?, out short)
+string :: Field static string.Empty
+string :: Method static string.Equals(string?, string?, System.StringComparison)
+string :: Method static string.IsNullOrEmpty(string?)
+string :: Method static string.IsNullOrWhiteSpace(string?)
+string :: Method string.CompareTo(string?)
+string :: Method string.Contains(char)
+string :: Method string.Contains(string)
+string :: Method string.EndsWith(string, System.StringComparison)
+string :: Method string.EndsWith(string)
+string :: Method string.Equals(string?, System.StringComparison)
+string :: Method string.IndexOf(char, int)
+string :: Method string.IndexOf(char)
+string :: Method string.IndexOf(string, System.StringComparison)
+string :: Method string.IndexOf(string)
+string :: Method string.Insert(int, string)
+string :: Method string.LastIndexOf(char)
+string :: Method string.Remove(int, int)
+string :: Method string.Remove(int)
+string :: Method string.Replace(char, char)
+string :: Method string.Replace(string, string?, System.StringComparison)
+string :: Method string.Replace(string, string?)
+string :: Method string.Split(char, int, System.StringSplitOptions)
+string :: Method string.Split(char, System.StringSplitOptions)
+string :: Method string.Split(char[]?, int, System.StringSplitOptions)
+string :: Method string.Split(char[]?, int)
+string :: Method string.Split(params char[]?)
+string :: Method string.Split(string?, System.StringSplitOptions)
+string :: Method string.Split(string[]?, System.StringSplitOptions)
+string :: Method string.StartsWith(string, System.StringComparison)
+string :: Method string.StartsWith(string)
+string :: Method string.String(char[]?)
+string :: Method string.Substring(int, int)
+string :: Method string.Substring(int)
+string :: Method string.ToLower()
+string :: Method string.ToLowerInvariant()
+string :: Method string.ToString()
+string :: Method string.ToUpper()
+string :: Method string.Trim()
+string :: Method string.TrimEnd()
+string :: Method string.TrimStart()
+string :: Method string.TrimStart(char)
+string :: Method string.TrimStart(params char[]?)
+string :: Property string.Length
+string :: Property string.this[int]
+System.AppContext :: Property static System.AppContext.BaseDirectory
+System.ArgumentException :: Method System.ArgumentException.ArgumentException(string?, string?)
+System.ArgumentException :: Property System.ArgumentException.Message
+System.ArgumentNullException :: Method System.ArgumentNullException.ArgumentNullException(string?)
+System.ArgumentOutOfRangeException :: Method System.ArgumentOutOfRangeException.ArgumentOutOfRangeException(string?)
+System.Array :: Method static System.Array.Clear(System.Array, int, int)
+System.Array :: Method static System.Array.Copy(System.Array, int, System.Array, int, int)
+System.Array :: Method static System.Array.IndexOf<T>(T[], T)
+System.Array :: Method System.Array.Clone()
+System.Array :: Method System.Array.GetLength(int)
+System.Array :: Property System.Array.Length
+System.Buffer :: Method static System.Buffer.BlockCopy(System.Array, int, System.Array, int, int)
+System.Collections.Concurrent.ConcurrentQueue<T> :: Method System.Collections.Concurrent.ConcurrentQueue<T>.ConcurrentQueue()
+System.Collections.Concurrent.ConcurrentQueue<T> :: Method System.Collections.Concurrent.ConcurrentQueue<T>.Enqueue(T)
+System.Collections.Concurrent.ConcurrentQueue<T> :: Method System.Collections.Concurrent.ConcurrentQueue<T>.TryDequeue(out T)
+System.Collections.Generic.Dictionary<TKey, TValue> :: Method System.Collections.Generic.Dictionary<TKey, TValue>.Add(TKey, TValue)
+System.Collections.Generic.Dictionary<TKey, TValue> :: Method System.Collections.Generic.Dictionary<TKey, TValue>.Clear()
+System.Collections.Generic.Dictionary<TKey, TValue> :: Method System.Collections.Generic.Dictionary<TKey, TValue>.ContainsKey(TKey)
+System.Collections.Generic.Dictionary<TKey, TValue> :: Method System.Collections.Generic.Dictionary<TKey, TValue>.Dictionary()
+System.Collections.Generic.Dictionary<TKey, TValue> :: Method System.Collections.Generic.Dictionary<TKey, TValue>.Dictionary(System.Collections.Generic.IEqualityComparer<TKey>?)
+System.Collections.Generic.Dictionary<TKey, TValue> :: Method System.Collections.Generic.Dictionary<TKey, TValue>.Remove(TKey)
+System.Collections.Generic.Dictionary<TKey, TValue> :: Method System.Collections.Generic.Dictionary<TKey, TValue>.TryAdd(TKey, TValue)
+System.Collections.Generic.Dictionary<TKey, TValue> :: Method System.Collections.Generic.Dictionary<TKey, TValue>.TryGetValue(TKey, out TValue)
+System.Collections.Generic.Dictionary<TKey, TValue> :: Property System.Collections.Generic.Dictionary<TKey, TValue>.Count
+System.Collections.Generic.Dictionary<TKey, TValue> :: Property System.Collections.Generic.Dictionary<TKey, TValue>.Keys
+System.Collections.Generic.Dictionary<TKey, TValue> :: Property System.Collections.Generic.Dictionary<TKey, TValue>.this[TKey]
+System.Collections.Generic.Dictionary<TKey, TValue> :: Property System.Collections.Generic.Dictionary<TKey, TValue>.Values
+System.Collections.Generic.Dictionary<TKey, TValue>.KeyCollection :: Property System.Collections.Generic.Dictionary<TKey, TValue>.KeyCollection.Count
+System.Collections.Generic.HashSet<T> :: Method System.Collections.Generic.HashSet<T>.Add(T)
+System.Collections.Generic.HashSet<T> :: Method System.Collections.Generic.HashSet<T>.Clear()
+System.Collections.Generic.HashSet<T> :: Method System.Collections.Generic.HashSet<T>.Contains(T)
+System.Collections.Generic.HashSet<T> :: Method System.Collections.Generic.HashSet<T>.HashSet()
+System.Collections.Generic.HashSet<T> :: Method System.Collections.Generic.HashSet<T>.HashSet(System.Collections.Generic.IEqualityComparer<T>?)
+System.Collections.Generic.HashSet<T> :: Method System.Collections.Generic.HashSet<T>.Remove(T)
+System.Collections.Generic.HashSet<T> :: Method System.Collections.Generic.HashSet<T>.UnionWith(System.Collections.Generic.IEnumerable<T>)
+System.Collections.Generic.IReadOnlyCollection<T> :: Property System.Collections.Generic.IReadOnlyCollection<T>.Count
+System.Collections.Generic.IReadOnlyList<T> :: Property System.Collections.Generic.IReadOnlyList<T>.this[int]
+System.Collections.Generic.KeyValuePair<TKey, TValue> :: Property System.Collections.Generic.KeyValuePair<TKey, TValue>.Key
+System.Collections.Generic.KeyValuePair<TKey, TValue> :: Property System.Collections.Generic.KeyValuePair<TKey, TValue>.Value
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.Add(T)
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.AddRange(System.Collections.Generic.IEnumerable<T>)
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.Clear()
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.Contains(T)
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.IndexOf(T)
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.Insert(int, T)
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.List()
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.List(int)
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.List(System.Collections.Generic.IEnumerable<T>)
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.Remove(T)
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.RemoveAll(System.Predicate<T>)
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.RemoveAt(int)
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.RemoveRange(int, int)
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.Sort()
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.Sort(System.Comparison<T>)
+System.Collections.Generic.List<T> :: Method System.Collections.Generic.List<T>.ToArray()
+System.Collections.Generic.List<T> :: Property System.Collections.Generic.List<T>.Count
+System.Collections.Generic.List<T> :: Property System.Collections.Generic.List<T>.this[int]
+System.Collections.Generic.Queue<T> :: Method System.Collections.Generic.Queue<T>.Clear()
+System.Collections.Generic.Queue<T> :: Method System.Collections.Generic.Queue<T>.Dequeue()
+System.Collections.Generic.Queue<T> :: Method System.Collections.Generic.Queue<T>.Enqueue(T)
+System.Collections.Generic.Queue<T> :: Method System.Collections.Generic.Queue<T>.Peek()
+System.Collections.Generic.Queue<T> :: Method System.Collections.Generic.Queue<T>.Queue()
+System.Collections.Generic.Queue<T> :: Method System.Collections.Generic.Queue<T>.ToArray()
+System.Collections.Generic.Queue<T> :: Property System.Collections.Generic.Queue<T>.Count
+System.Collections.Generic.Stack<T> :: Method System.Collections.Generic.Stack<T>.Clear()
+System.Collections.Generic.Stack<T> :: Method System.Collections.Generic.Stack<T>.Pop()
+System.Collections.Generic.Stack<T> :: Method System.Collections.Generic.Stack<T>.Push(T)
+System.Collections.Generic.Stack<T> :: Method System.Collections.Generic.Stack<T>.Stack()
+System.Collections.Generic.Stack<T> :: Property System.Collections.Generic.Stack<T>.Count
+System.Collections.ObjectModel.Collection<T> :: Method System.Collections.ObjectModel.Collection<T>.Add(T)
+System.Collections.ObjectModel.ReadOnlyCollection<T> :: Method System.Collections.ObjectModel.ReadOnlyCollection<T>.Contains(T)
+System.Convert :: Method static System.Convert.ChangeType(object?, System.Type, System.IFormatProvider?)
+System.Convert :: Method static System.Convert.ToBoolean(string?)
+System.Convert :: Method static System.Convert.ToInt32(bool)
+System.Convert :: Method static System.Convert.ToInt32(string?)
+System.DateTime :: Method static System.DateTime.operator <(System.DateTime, System.DateTime)
+System.DateTime :: Method static System.DateTime.operator >(System.DateTime, System.DateTime)
+System.Diagnostics.Debug :: Method static System.Diagnostics.Debug.WriteLine(string?, string?)
+System.Diagnostics.Debug :: Method static System.Diagnostics.Debug.WriteLine(string?)
+System.Enum :: Method static System.Enum.GetValues(System.Type)
+System.Enum :: Method System.Enum.HasFlag(System.Enum)
+System.Enum :: Method System.Enum.ToString()
+System.Environment :: Method static System.Environment.GetEnvironmentVariable(string)
+System.Environment :: Method static System.Environment.GetFolderPath(System.Environment.SpecialFolder)
+System.Environment.SpecialFolder :: Field static System.Environment.SpecialFolder.LocalApplicationData
+System.Exception :: Method System.Exception.Exception(string?, System.Exception?)
+System.Exception :: Property System.Exception.Message
+System.Globalization.CultureInfo :: Property static System.Globalization.CultureInfo.InvariantCulture
+System.Globalization.NumberStyles :: Field static System.Globalization.NumberStyles.Float
+System.Globalization.NumberStyles :: Field static System.Globalization.NumberStyles.Integer
+System.Globalization.StringInfo :: Method static System.Globalization.StringInfo.GetTextElementEnumerator(string)
+System.Globalization.TextElementEnumerator :: Method System.Globalization.TextElementEnumerator.MoveNext()
+System.Globalization.TextElementEnumerator :: Property System.Globalization.TextElementEnumerator.ElementIndex
+System.HashCode :: Method System.HashCode.Add<T>(T)
+System.HashCode :: Method System.HashCode.HashCode()
+System.HashCode :: Method System.HashCode.ToHashCode()
+System.InvalidOperationException :: Method System.InvalidOperationException.InvalidOperationException(string?)
+System.IO.Directory :: Method static System.IO.Directory.CreateDirectory(string)
+System.IO.Directory :: Method static System.IO.Directory.EnumerateDirectories(string)
+System.IO.Directory :: Method static System.IO.Directory.EnumerateFileSystemEntries(string)
+System.IO.Directory :: Method static System.IO.Directory.Exists(string?)
+System.IO.Directory :: Method static System.IO.Directory.GetFileSystemEntries(string)
+System.IO.File :: Method static System.IO.File.Copy(string, string, bool)
+System.IO.File :: Method static System.IO.File.Delete(string)
+System.IO.File :: Method static System.IO.File.Exists(string?)
+System.IO.File :: Method static System.IO.File.Move(string, string)
+System.IO.File :: Method static System.IO.File.Open(string, System.IO.FileMode, System.IO.FileAccess, System.IO.FileShare)
+System.IO.FileAccess :: Field static System.IO.FileAccess.Read
+System.IO.FileAccess :: Field static System.IO.FileAccess.Write
+System.IO.FileMode :: Field static System.IO.FileMode.Create
+System.IO.FileMode :: Field static System.IO.FileMode.Open
+System.IO.FileShare :: Field static System.IO.FileShare.None
+System.IO.FileShare :: Field static System.IO.FileShare.Read
+System.IO.InvalidDataException :: Method System.IO.InvalidDataException.InvalidDataException(string?)
+System.IO.MemoryStream :: Method System.IO.MemoryStream.MemoryStream()
+System.IO.MemoryStream :: Method System.IO.MemoryStream.MemoryStream(byte[])
+System.IO.MemoryStream :: Method System.IO.MemoryStream.ToArray()
+System.IO.Path :: Field static System.IO.Path.DirectorySeparatorChar
+System.IO.Path :: Method static System.IO.Path.ChangeExtension(string?, string?)
+System.IO.Path :: Method static System.IO.Path.Combine(string, string, string, string)
+System.IO.Path :: Method static System.IO.Path.Combine(string, string, string)
+System.IO.Path :: Method static System.IO.Path.Combine(string, string)
+System.IO.Path :: Method static System.IO.Path.GetDirectoryName(string?)
+System.IO.Path :: Method static System.IO.Path.GetExtension(string?)
+System.IO.Path :: Method static System.IO.Path.GetFileName(string?)
+System.IO.Path :: Method static System.IO.Path.GetFileNameWithoutExtension(string?)
+System.IO.Path :: Method static System.IO.Path.GetFullPath(string)
+System.IO.Path :: Method static System.IO.Path.IsPathRooted(string?)
+System.IO.Stream :: Method System.IO.Stream.CopyTo(System.IO.Stream)
+System.IO.StreamReader :: Method System.IO.StreamReader.Close()
+System.IO.StreamReader :: Method System.IO.StreamReader.ReadLine()
+System.IO.StreamReader :: Method System.IO.StreamReader.ReadToEnd()
+System.IO.StreamReader :: Method System.IO.StreamReader.StreamReader(string)
+System.IO.StreamReader :: Method System.IO.StreamReader.StreamReader(System.IO.Stream, System.Text.Encoding, bool)
+System.IO.StreamReader :: Method System.IO.StreamReader.StreamReader(System.IO.Stream)
+System.IO.StreamReader :: Property System.IO.StreamReader.EndOfStream
+System.IO.StreamWriter :: Method System.IO.StreamWriter.Close()
+System.IO.StreamWriter :: Method System.IO.StreamWriter.StreamWriter(string)
+System.IO.StreamWriter :: Method System.IO.StreamWriter.StreamWriter(System.IO.Stream)
+System.IO.StreamWriter :: Method System.IO.StreamWriter.WriteLine(string?)
+System.IO.TextWriter :: Method System.IO.TextWriter.WriteLine(int)
+System.Linq.Enumerable :: Method static System.Linq.Enumerable.Average(System.Collections.Generic.IEnumerable<double>)
+System.Linq.Enumerable :: Method static System.Linq.Enumerable.Concat<TSource>(System.Collections.Generic.IEnumerable<TSource>, System.Collections.Generic.IEnumerable<TSource>)
+System.Linq.Enumerable :: Method static System.Linq.Enumerable.Contains<TSource>(System.Collections.Generic.IEnumerable<TSource>, TSource)
+System.Linq.Enumerable :: Method static System.Linq.Enumerable.Count<TSource>(System.Collections.Generic.IEnumerable<TSource>, System.Func<TSource, bool>)
+System.Linq.Enumerable :: Method static System.Linq.Enumerable.FirstOrDefault<TSource>(System.Collections.Generic.IEnumerable<TSource>, System.Func<TSource, bool>)
+System.Linq.Enumerable :: Method static System.Linq.Enumerable.FirstOrDefault<TSource>(System.Collections.Generic.IEnumerable<TSource>)
+System.Linq.Enumerable :: Method static System.Linq.Enumerable.OfType<TResult>(System.Collections.IEnumerable)
+System.Linq.Enumerable :: Method static System.Linq.Enumerable.OrderBy<TSource, TKey>(System.Collections.Generic.IEnumerable<TSource>, System.Func<TSource, TKey>, System.Collections.Generic.IComparer<TKey>?)
+System.Linq.Enumerable :: Method static System.Linq.Enumerable.Select<TSource, TResult>(System.Collections.Generic.IEnumerable<TSource>, System.Func<TSource, TResult>)
+System.Linq.Enumerable :: Method static System.Linq.Enumerable.ToArray<TSource>(System.Collections.Generic.IEnumerable<TSource>)
+System.Linq.Enumerable :: Method static System.Linq.Enumerable.ToList<TSource>(System.Collections.Generic.IEnumerable<TSource>)
+System.Linq.Enumerable :: Method static System.Linq.Enumerable.Where<TSource>(System.Collections.Generic.IEnumerable<TSource>, System.Func<TSource, bool>)
+System.Linq.Expressions.Expression :: Method static System.Linq.Expressions.Expression.ArrayIndex(System.Linq.Expressions.Expression, System.Linq.Expressions.Expression)
+System.Linq.Expressions.Expression :: Method static System.Linq.Expressions.Expression.Constant(object?)
+System.Linq.Expressions.Expression :: Method static System.Linq.Expressions.Expression.Convert(System.Linq.Expressions.Expression, System.Type)
+System.Linq.Expressions.Expression :: Method static System.Linq.Expressions.Expression.Lambda(System.Type, System.Linq.Expressions.Expression, params System.Linq.Expressions.ParameterExpression[]?)
+System.Linq.Expressions.Expression :: Method static System.Linq.Expressions.Expression.New(System.Reflection.ConstructorInfo, params System.Linq.Expressions.Expression[]?)
+System.Linq.Expressions.Expression :: Method static System.Linq.Expressions.Expression.Parameter(System.Type, string?)
+System.Linq.Expressions.LambdaExpression :: Method System.Linq.Expressions.LambdaExpression.Compile()
+System.Math :: Field static System.Math.PI
+System.Math :: Method static System.Math.Abs(float)
+System.Math :: Method static System.Math.Abs(int)
+System.Math :: Method static System.Math.Atan2(double, double)
+System.Math :: Method static System.Math.Ceiling(double)
+System.Math :: Method static System.Math.Clamp(double, double, double)
+System.Math :: Method static System.Math.Clamp(float, float, float)
+System.Math :: Method static System.Math.Clamp(int, int, int)
+System.Math :: Method static System.Math.Cos(double)
+System.Math :: Method static System.Math.Floor(double)
+System.Math :: Method static System.Math.Max(float, float)
+System.Math :: Method static System.Math.Max(int, int)
+System.Math :: Method static System.Math.Min(double, double)
+System.Math :: Method static System.Math.Min(float, float)
+System.Math :: Method static System.Math.Min(int, int)
+System.Math :: Method static System.Math.Min(long, long)
+System.Math :: Method static System.Math.Pow(double, double)
+System.Math :: Method static System.Math.Round(double, int)
+System.Math :: Method static System.Math.Round(double, System.MidpointRounding)
+System.Math :: Method static System.Math.Round(double)
+System.Math :: Method static System.Math.Sign(float)
+System.Math :: Method static System.Math.Sign(int)
+System.Math :: Method static System.Math.Sin(double)
+System.Math :: Method static System.Math.Sqrt(double)
+System.MathF :: Field static System.MathF.PI
+System.MathF :: Field static System.MathF.Tau
+System.MathF :: Method static System.MathF.Abs(float)
+System.MathF :: Method static System.MathF.Asin(float)
+System.MathF :: Method static System.MathF.Atan(float)
+System.MathF :: Method static System.MathF.Atan2(float, float)
+System.MathF :: Method static System.MathF.Ceiling(float)
+System.MathF :: Method static System.MathF.Cos(float)
+System.MathF :: Method static System.MathF.Floor(float)
+System.MathF :: Method static System.MathF.IEEERemainder(float, float)
+System.MathF :: Method static System.MathF.Max(float, float)
+System.MathF :: Method static System.MathF.Min(float, float)
+System.MathF :: Method static System.MathF.Pow(float, float)
+System.MathF :: Method static System.MathF.Round(float)
+System.MathF :: Method static System.MathF.Sign(float)
+System.MathF :: Method static System.MathF.Sin(float)
+System.MathF :: Method static System.MathF.Sqrt(float)
+System.MathF :: Method static System.MathF.Tan(float)
+System.MathF :: Method static System.MathF.Truncate(float)
+System.MidpointRounding :: Field static System.MidpointRounding.AwayFromZero
+System.MissingMemberException :: Property System.MissingMemberException.Message
+System.Nullable<T> :: Property System.Nullable<T>.HasValue
+System.Nullable<T> :: Property System.Nullable<T>.Value
+System.NullReferenceException :: Method System.NullReferenceException.NullReferenceException(string?)
+System.PlatformNotSupportedException :: Method System.PlatformNotSupportedException.PlatformNotSupportedException()
+System.Random :: Method System.Random.Next(int, int)
+System.Random :: Method System.Random.Next(int)
+System.Random :: Method System.Random.NextDouble()
+System.Random :: Method System.Random.Random()
+System.Reflection.Assembly :: Method static System.Reflection.Assembly.GetExecutingAssembly()
+System.Reflection.AssemblyInformationalVersionAttribute :: Property System.Reflection.AssemblyInformationalVersionAttribute.InformationalVersion
+System.Reflection.BindingFlags :: Field static System.Reflection.BindingFlags.Instance
+System.Reflection.BindingFlags :: Field static System.Reflection.BindingFlags.NonPublic
+System.Reflection.BindingFlags :: Field static System.Reflection.BindingFlags.Public
+System.Reflection.BindingFlags :: Field static System.Reflection.BindingFlags.Static
+System.Reflection.CustomAttributeExtensions :: Method static System.Reflection.CustomAttributeExtensions.GetCustomAttribute<T>(System.Reflection.Assembly)
+System.Reflection.FieldInfo :: Method static System.Reflection.FieldInfo.operator ==(System.Reflection.FieldInfo?, System.Reflection.FieldInfo?)
+System.Reflection.FieldInfo :: Method System.Reflection.FieldInfo.GetValue(object?)
+System.Reflection.FieldInfo :: Method System.Reflection.FieldInfo.SetValue(object?, object?)
+System.Reflection.FieldInfo :: Property System.Reflection.FieldInfo.FieldType
+System.Reflection.MemberInfo :: Property System.Reflection.MemberInfo.Name
+System.Reflection.MethodBase :: Method System.Reflection.MethodBase.GetParameters()
+System.Reflection.ParameterInfo :: Property System.Reflection.ParameterInfo.ParameterType
+System.Runtime.CompilerServices.ConditionalWeakTable<TKey, TValue> :: Method System.Runtime.CompilerServices.ConditionalWeakTable<TKey, TValue>.AddOrUpdate(TKey, TValue)
+System.Runtime.CompilerServices.ConditionalWeakTable<TKey, TValue> :: Method System.Runtime.CompilerServices.ConditionalWeakTable<TKey, TValue>.ConditionalWeakTable()
+System.Runtime.CompilerServices.ConditionalWeakTable<TKey, TValue> :: Method System.Runtime.CompilerServices.ConditionalWeakTable<TKey, TValue>.TryGetValue(TKey, out TValue)
+System.Runtime.CompilerServices.SwitchExpressionException :: Method System.Runtime.CompilerServices.SwitchExpressionException.SwitchExpressionException()
+System.Runtime.CompilerServices.UnsafeAccessorAttribute :: Property System.Runtime.CompilerServices.UnsafeAccessorAttribute.Name
+System.Runtime.CompilerServices.UnsafeAccessorKind :: Field static System.Runtime.CompilerServices.UnsafeAccessorKind.Method
+System.Runtime.InteropServices.MemoryMarshal :: Method static System.Runtime.InteropServices.MemoryMarshal.AsBytes<T>(System.Span<T>)
+System.Span<T> :: Method System.Span<T>.ToArray()
+System.StringComparer :: Property static System.StringComparer.OrdinalIgnoreCase
+System.StringComparison :: Field static System.StringComparison.Ordinal
+System.StringComparison :: Field static System.StringComparison.OrdinalIgnoreCase
+System.StringSplitOptions :: Field static System.StringSplitOptions.None
+System.StringSplitOptions :: Field static System.StringSplitOptions.TrimEntries
+System.Text.Encoding :: Property static System.Text.Encoding.UTF8
+System.Text.RegularExpressions.Regex :: Method System.Text.RegularExpressions.Regex.IsMatch(string)
+System.Text.RegularExpressions.Regex :: Method System.Text.RegularExpressions.Regex.Regex(string, System.Text.RegularExpressions.RegexOptions)
+System.Text.RegularExpressions.RegexOptions :: Field static System.Text.RegularExpressions.RegexOptions.CultureInvariant
+System.Text.RegularExpressions.RegexOptions :: Field static System.Text.RegularExpressions.RegexOptions.IgnoreCase
+System.Text.StringBuilder :: Method System.Text.StringBuilder.Append(char)
+System.Text.StringBuilder :: Method System.Text.StringBuilder.Append(string?)
+System.Text.StringBuilder :: Method System.Text.StringBuilder.StringBuilder(int)
+System.Text.StringBuilder :: Method System.Text.StringBuilder.ToString()
+System.Text.StringBuilder :: Property System.Text.StringBuilder.Length
+System.Threading.CancellationToken :: Property System.Threading.CancellationToken.IsCancellationRequested
+System.Threading.CancellationTokenSource :: Method System.Threading.CancellationTokenSource.Cancel()
+System.Threading.CancellationTokenSource :: Method System.Threading.CancellationTokenSource.CancellationTokenSource()
+System.Threading.CancellationTokenSource :: Property System.Threading.CancellationTokenSource.Token
+System.Threading.Interlocked :: Method static System.Threading.Interlocked.Decrement(ref int)
+System.Threading.Interlocked :: Method static System.Threading.Interlocked.Exchange(ref int, int)
+System.Threading.Interlocked :: Method static System.Threading.Interlocked.Increment(ref int)
+System.Threading.Thread :: Method static System.Threading.Thread.Sleep(int)
+System.Threading.Thread :: Method System.Threading.Thread.Join()
+System.Threading.Thread :: Method System.Threading.Thread.Join(int)
+System.Threading.Thread :: Method System.Threading.Thread.Start()
+System.Threading.Thread :: Method System.Threading.Thread.Thread(System.Threading.ParameterizedThreadStart)
+System.Threading.Thread :: Method System.Threading.Thread.Thread(System.Threading.ThreadStart)
+System.Threading.Thread :: Property System.Threading.Thread.IsAlive
+System.Threading.Thread :: Property System.Threading.Thread.IsBackground
+System.Threading.Thread :: Property System.Threading.Thread.Name
+System.Threading.ThreadPool :: Method static System.Threading.ThreadPool.QueueUserWorkItem(System.Threading.WaitCallback)
+System.Threading.Volatile :: Method static System.Threading.Volatile.Read(ref readonly int)
+System.Threading.Volatile :: Method static System.Threading.Volatile.Write(ref int, int)
+System.TimeSpan :: Property System.TimeSpan.Milliseconds
+System.TimeSpan :: Property System.TimeSpan.Ticks
+System.TimeSpan :: Property System.TimeSpan.TotalMilliseconds
+System.TimeSpan :: Property System.TimeSpan.TotalSeconds
+System.Type :: Method static System.Type.operator !=(System.Type?, System.Type?)
+System.Type :: Method static System.Type.operator ==(System.Type?, System.Type?)
+System.Type :: Method System.Type.GetConstructors()
+System.Type :: Method System.Type.GetField(string, System.Reflection.BindingFlags)
+System.Type :: Method System.Type.GetField(string)
+System.Type :: Method System.Type.GetFields(System.Reflection.BindingFlags)

@@ -1,0 +1,142 @@
+DEVKITPRO ?= /opt/devkitpro
+DEVKITARM ?= $(DEVKITPRO)/devkitARM
+export PATH := $(DEVKITARM)/bin:$(DEVKITPRO)/tools/bin:$(PATH)
+
+CXX      := arm-none-eabi-g++
+AS       := arm-none-eabi-as
+PICASSO  := picasso
+BIN2S    := bin2s
+SMDHTOOL := smdhtool
+DSXTOOL  := 3dsxtool
+
+TARGET          := ladxhd3ds
+APP_TITLE       := Link's Awakening DS HD
+APP_DESCRIPTION := Native HD dual-screen port
+APP_AUTHOR      := ladxhd-3ds
+APP_VERSION     := 0.9.0
+VER_MAJOR := $(word 1,$(subst ., ,$(APP_VERSION)))
+VER_MINOR := $(word 2,$(subst ., ,$(APP_VERSION)))
+VER_MICRO := $(word 3,$(subst ., ,$(APP_VERSION)))
+ICON_DEFAULT    := meta/icon.png
+ICON            ?= $(if $(wildcard $(ICON_DEFAULT)),$(ICON_DEFAULT),$(DEVKITPRO)/libctru/default_icon.png)
+
+GEN_SRCS   := $(sort $(wildcard gen/*.cpp))
+RT_SRCS    := $(filter-out runtime/plat_sdl.cpp,$(sort $(wildcard runtime/*.cpp)))
+SHADER_OBJ := build-3ds/vshader_3ds_shbin.o
+
+GEN_OBJS   := $(patsubst gen/%.cpp,build-3ds/%.o,$(GEN_SRCS))
+RT_OBJS    := $(patsubst runtime/%.cpp,build-3ds/%.o,$(RT_SRCS))
+OBJS       := $(GEN_OBJS) $(RT_OBJS) $(SHADER_OBJ)
+DEPS       := $(patsubst %.o,%.d,$(GEN_OBJS) $(RT_OBJS))
+
+ARCH     := -march=armv6k -mtune=mpcore -mfloat-abi=hard -mtp=soft
+CXXFLAGS := -std=gnu++20 -fwrapv -O2 -g $(ARCH) -mword-relocations -ffunction-sections -fdata-sections -D__3DS__ -D_3DS -DAPP_VERSION=\"$(APP_VERSION)\" -Iruntime -Igen -Ibuild-3ds -I$(DEVKITPRO)/libctru/include -I$(DEVKITPRO)/portlibs/3ds/include -MMD -MP
+LDFLAGS  := -specs=3dsx.specs $(ARCH) -Wl,-Map,build-3ds/$(TARGET).map -Wl,--gc-sections -L$(DEVKITPRO)/libctru/lib -L$(DEVKITPRO)/portlibs/3ds/lib
+LIBS     := -lcitro3d -lctru -lpng16 -lz -lm
+
+.PHONY: all clean cia banner
+
+all: $(TARGET).3dsx
+
+$(TARGET).3dsx: build-3ds/$(TARGET).elf build-3ds/$(TARGET).smdh
+	$(DSXTOOL) $< $@ --smdh=build-3ds/$(TARGET).smdh
+
+build-3ds/$(TARGET).smdh: $(ICON)
+	@mkdir -p $(dir $@)
+	$(SMDHTOOL) --create "$(APP_TITLE)" "$(APP_DESCRIPTION)" "$(APP_AUTHOR)" "$(ICON)" $@
+
+build-3ds/$(TARGET).elf: $(OBJS)
+	@mkdir -p $(dir $@)
+	$(CXX) $(LDFLAGS) $(OBJS) $(LIBS) -o $@
+
+build-3ds/plat_3ds.o: build-3ds/vshader_3ds_shbin.h
+
+build-3ds/%.o: gen/%.cpp
+	@mkdir -p $(dir $@)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+build-3ds/%.o: runtime/%.cpp
+	@mkdir -p $(dir $@)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+build-3ds/vshader_3ds.shbin: runtime/vshader_3ds.v.pica
+	@mkdir -p $(dir $@)
+	$(PICASSO) -o $@ $<
+
+build-3ds/%_shbin.s build-3ds/%_shbin.h: build-3ds/%.shbin
+	@mkdir -p $(dir $@)
+	$(BIN2S) -a 4 -H build-3ds/$*_shbin.h $< > build-3ds/$*_shbin.s
+
+build-3ds/vshader_3ds_shbin.o: build-3ds/vshader_3ds_shbin.s
+	@mkdir -p $(dir $@)
+	$(CXX) $(ARCH) -c $< -o $@
+
+# ---------------------------------------------------------------- ctr-hwtest
+# Test build for ctr-hwtest (~/Downloads/ctr-hwtest, project hwtest.json): only the
+# files with hooks are rebuilt with -DHWTEST, into build-3ds/hw/, plus hwtarget.c.
+HWLINK   ?= $(HOME)/Downloads/ctr-hwtest
+HW_FILES := main plat_3ds core
+HW_OBJS  := $(filter-out $(addprefix build-3ds/,$(addsuffix .o,$(HW_FILES))),$(OBJS)) \
+            $(addprefix build-3ds/hw/,$(addsuffix .o,$(HW_FILES))) build-3ds/hw/hwtarget.o
+HW_CXXFLAGS = $(CXXFLAGS) -DHWTEST -I$(HWLINK)/console -I$(HWLINK)/out/include
+
+.PHONY: hwtest
+hwtest: $(TARGET)-hw.3dsx
+
+$(TARGET)-hw.3dsx: build-3ds/$(TARGET)-hw.elf build-3ds/$(TARGET).smdh
+	$(DSXTOOL) $< $@ --smdh=build-3ds/$(TARGET).smdh
+
+build-3ds/$(TARGET)-hw.elf: $(HW_OBJS)
+	$(CXX) $(LDFLAGS) -Wl,--wrap=svcBreak,--wrap=abort $(HW_OBJS) $(LIBS) -o $@
+
+build-3ds/hw/plat_3ds.o: build-3ds/vshader_3ds_shbin.h
+build-3ds/hw/%.o: runtime/%.cpp
+	@mkdir -p $(dir $@)
+	$(CXX) $(HW_CXXFLAGS) -c $< -o $@
+
+build-3ds/hw/hwtarget.o: $(HWLINK)/console/hwtarget.c
+	@mkdir -p $(dir $@)
+	arm-none-eabi-gcc -O2 -g $(ARCH) -mword-relocations -D__3DS__ -I$(DEVKITPRO)/libctru/include -I$(HWLINK)/console -I$(HWLINK)/out/include -c $< -o $@
+
+# ---------------------------------------------------------------- CIA
+# 3D HOME Menu banner (tools/banner3d): HD intro art + procedural egg -> glTF -> CGFX
+# (pycgfx in ref/pycgfx, venv in ~/.cache/ladxhd-3ds/venv-cgfx), jingle from the HD's GBS.
+HD_DATA     ?= $(HOME)/Downloads/Links Awakening DX HD v2.0.6 [Linux - x86-64]/Link's Awakening DX HD v2.0.6 [Linux x86-64 - OpenGL]/Data
+BANNER_PY   ?= $(HOME)/.cache/ladxhd-3ds/venv-cgfx/bin/python3
+BANNERTOOL  := tools/3ds-bin/bannertool
+MAKEROM     := tools/3ds-bin/makerom
+
+banner: build-3ds/banner.bnr build-3ds/icon.icn
+
+build-3ds/banner.cgfx: tools/banner3d/make_scene.py tools/banner3d/to_cgfx.py
+	@mkdir -p build-3ds
+	$(BANNER_PY) tools/banner3d/make_scene.py "$(HD_DATA)/Intro" build-3ds/banner.glb
+	$(BANNER_PY) tools/banner3d/to_cgfx.py build-3ds/banner.glb $@
+	@test $$(stat -c%s $@) -lt 524288 || { echo "banner.cgfx >= 512 KB, the 3DS will not load it"; exit 1; }
+
+build-3ds/jingle.wav: tools/banner3d/make_jingle.py
+	@mkdir -p build-3ds
+	python3 tools/banner3d/make_jingle.py "$(HD_DATA)/Music/awakening.gbs" $@ 12 3.0
+
+build-3ds/banner.bnr: build-3ds/banner.cgfx build-3ds/jingle.wav
+	$(BANNERTOOL) makebanner -ci build-3ds/banner.cgfx -a build-3ds/jingle.wav -o $@
+
+build-3ds/icon.png: tools/banner3d/make_icon.py
+	@mkdir -p build-3ds
+	$(BANNER_PY) tools/banner3d/make_icon.py "$(HD_DATA)/Icon/Icon.png" $@
+
+build-3ds/icon.icn: build-3ds/icon.png
+	$(BANNERTOOL) makesmdh -s "$(APP_TITLE)" -l "$(APP_DESCRIPTION) v$(APP_VERSION)" -p "$(APP_AUTHOR)" -i $< -o $@
+
+cia: $(TARGET).cia
+
+$(TARGET).cia: build-3ds/$(TARGET).elf build-3ds/banner.bnr build-3ds/icon.icn meta/app.rsf
+	$(MAKEROM) -f cia -o $@ -DAPP_ENCRYPTED=false -target t -elf build-3ds/$(TARGET).elf \
+		-icon build-3ds/icon.icn -banner build-3ds/banner.bnr -rsf meta/app.rsf \
+		-ver $$(( ($(VER_MAJOR) << 10) | ($(VER_MINOR) << 4) | $(VER_MICRO) ))
+	@echo built $@ v$(APP_VERSION)
+
+clean:
+	rm -rf build-3ds $(TARGET).3dsx
+
+-include $(DEPS)
