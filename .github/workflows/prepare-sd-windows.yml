@@ -1,0 +1,49 @@
+name: prepare_sd for Windows
+
+# Builds prepare_sd.exe (tools/prepare_sd.cpp) and attaches it to a release.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to attach prepare_sd.exe to (empty = build only)
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: msys2 {0}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: UCRT64
+          install: >-
+            mingw-w64-ucrt-x86_64-gcc
+            mingw-w64-ucrt-x86_64-pkgconf
+            mingw-w64-ucrt-x86_64-libpng
+      - name: Build
+        run: |
+          windres tools/win/prepare_sd.rc -O coff -o prepare_sd_res.o
+          STATIC=1 RES_OBJ="$PWD/prepare_sd_res.o" bash tools/build_prepare.sh "$PWD/prepare_sd.exe"
+      - name: Check that it starts without extra DLLs
+        run: |
+          ! ldd prepare_sd.exe | grep -i ucrt64
+          ./prepare_sd.exe </dev/null | grep -q "builds the SD card folder"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prepare_sd-windows
+          path: prepare_sd.exe
+      - name: Attach to the release
+        if: github.event_name == 'release' || inputs.tag != ''
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: gh release upload "$TAG" prepare_sd.exe --clobber --repo "$GITHUB_REPOSITORY"
