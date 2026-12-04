@@ -118,6 +118,9 @@
   pre code { background: none; padding: 0; }
   .os { margin-top: 10px; }
   .os b { display: inline-block; min-width: 9ch; }
+  .qr { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; margin-top: 14px; }
+  .qr img { background: #fff; border: 2px solid var(--line); border-radius: 6px; image-rendering: pixelated; }
+  .qr p { flex: 1 1 240px; margin: 0; }
 
   table { border-collapse: collapse; width: 100%; margin-top: 24px; background: var(--paper-light); }
   th, td { text-align: left; padding: 10px 14px; border: 2px solid var(--line); }
@@ -210,7 +213,12 @@ cd ladxhd-3ds
       <li><b>Copy it to the SD card</b>
         <p>Copy the <code>sd/3ds</code> folder to the root of the card, merging it with the <code>3ds</code> folder already there.</p></li>
       <li><b>Install and play</b>
-        <p>Install <code>ladxhd3ds.cia</code> with FBI, then start <em>Link's Awakening DX HD</em> from the HOME Menu.</p></li>
+        <p>Install <code>ladxhd3ds.cia</code> with FBI, then start <em>Link's Awakening DX HD</em> from the HOME Menu.</p>
+        <div class="qr">
+          <img src="screenshots/qr-cia.png" width="180" height="180" alt="QR code for FBI: latest ladxhd3ds.cia">
+          <p><b>No card reader?</b> In FBI, open <em>Remote Install</em> &gt; <em>Scan QR Code</em> and scan this code.
+             The console downloads and installs the latest CIA over Wi-Fi.</p>
+        </div></li>
     </ol>
   </section>
 

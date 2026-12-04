@@ -67,7 +67,10 @@ Steps:
    (Debian/Ubuntu: `sudo apt install g++ pkg-config libpng-dev python3`).
 3. Copy the `sd/3ds` folder to the root of your SD card, merging it with the `3ds` folder already there.
    You should end up with `sdmc:/3ds/ladxhd/Data`, `Content` and `cache`.
-4. Copy `ladxhd3ds.cia` to the SD card and install it with FBI.
+4. Install the CIA with FBI. Either copy `ladxhd3ds.cia` to the SD card and install it from there, or open
+   FBI > *Remote Install* > *Scan QR Code* and scan this code (the console downloads the latest release over Wi-Fi):
+
+   <img src="docs/screenshots/qr-cia.png" width="180" alt="QR code for FBI: latest ladxhd3ds.cia">
 5. Start **Link's Awakening DX HD** from the HOME Menu.
 
 Saves are stored in `sdmc:/3ds/ladxhd/save`.
