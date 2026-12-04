@@ -34,8 +34,11 @@ jobs:
           STATIC=1 RES_OBJ="$PWD/prepare_sd_res.o" bash tools/build_prepare.sh "$PWD/prepare_sd.exe"
       - name: Check that it starts without extra DLLs
         run: |
-          ! ldd prepare_sd.exe | grep -i ucrt64
-          ./prepare_sd.exe </dev/null | grep -q "builds the SD card folder"
+          ldd prepare_sd.exe
+          if ldd prepare_sd.exe | grep -qi ucrt64; then echo "needs MSYS2 DLLs"; exit 1; fi
+          out=$(./prepare_sd.exe </dev/null || true)   # no arguments: prints the usage, exits 1
+          echo "$out"
+          echo "$out" | grep -q "builds the SD card folder"
       - uses: actions/upload-artifact@v4
         with:
           name: prepare_sd-windows
