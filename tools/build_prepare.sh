@@ -8,7 +8,8 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="${1:-$ROOT/build/prepare_sd}"
 OBJ="$ROOT/build/prep"
 CXX="${CXX:-g++}"
-FLAGS=(-std=c++20 -O2 -I"$ROOT/runtime")
+# _USE_MATH_DEFINES: M_PI under strict ISO C++ on MinGW
+FLAGS=(-std=c++20 -O2 -D_USE_MATH_DEFINES -I"$ROOT/runtime")
 PKG=(pkg-config)
 LINK=()
 if [ "${STATIC:-0}" = 1 ]; then
