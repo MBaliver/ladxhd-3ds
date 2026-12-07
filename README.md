@@ -130,3 +130,11 @@ How the source is laid out:
 - *Link's Awakening DX HD* is a fan remake developed by Bighead; this port is built on that work.
 - *The Legend of Zelda: Link's Awakening* is © Nintendo. This is an unofficial fan project, not affiliated
   with or endorsed by Nintendo. The game's data files are not distributed here: you must supply your own copy.
+
+## License
+
+This port follows the license status of the code it is built on. *Link's Awakening DX HD*
+([ladxhd_updated](https://gitlab.com/bighead.0/ladxhd_updated)) has no license file; its README invites
+people to fork the code and port it to other platforms, and this project is such a port. Until upstream adopts a
+license, this repository has none either: the code is published for reference, building and playing, and the
+same terms as upstream apply. If upstream adds a license, this port will adopt the same one.
