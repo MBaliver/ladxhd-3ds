@@ -10,7 +10,7 @@ SMDHTOOL := smdhtool
 DSXTOOL  := 3dsxtool
 
 TARGET          := ladxhd3ds
-APP_TITLE       := Link's Awakening DX HD
+APP_TITLE       := Link's Awakening DS HD
 APP_DESCRIPTION := Native HD dual-screen port
 APP_AUTHOR      := MBaliver / Bighead
 APP_VERSION     := 0.9.1

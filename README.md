@@ -1,9 +1,9 @@
 # ladxhd-3ds
 
-A native Nintendo 3DS port of **Link's Awakening DX HD**, the fan-made PC remake, rebuilt around two screens:
+**Link's Awakening DS HD** is a native Nintendo 3DS port of *Link's Awakening DX HD*, the fan-made PC remake, rebuilt around two screens:
 the game plays on the top screen and the touch screen holds your items, map, quest progress and menus.
 
-**Beta 0.9.** Only the **New Nintendo 2DS XL** has been tested so far. See [Compatibility](#compatibility).
+**Beta 0.9.1.** Only the **New Nintendo 2DS XL** has been tested so far. See [Compatibility](#compatibility).
 
 **[See the showcase page](https://mbaliver.github.io/ladxhd-3ds/)**
 
@@ -71,7 +71,7 @@ Steps:
    FBI > *Remote Install* > *Scan QR Code* and scan this code (the console downloads the latest release over Wi-Fi):
 
    <img src="docs/screenshots/qr-cia.png" width="180" alt="QR code for FBI: latest ladxhd3ds.cia">
-5. Start **Link's Awakening DX HD** from the HOME Menu.
+5. Start **Link's Awakening DS HD** from the HOME Menu.
 
 Saves are stored in `sdmc:/3ds/ladxhd/save`.
 
